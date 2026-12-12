@@ -1,0 +1,3093 @@
+{
+  "schema": 1,
+  "revision": "2026-12-12-v1",
+  "modules": [
+    {
+      "id": "5b5",
+      "name": "5B5 Photonic Devices",
+      "lectures": [
+        {
+          "id": "5b5-l01",
+          "number": 1,
+          "title": "Photons, ray optics and aberrations",
+          "page": 1,
+          "status": "First pass — full page reviewed",
+          "cards": [
+            {
+              "id": "5b5-l01-g-coherence",
+              "type": "general",
+              "question": "How do incoherent and coherent sources differ in the notes?",
+              "answer": "Incoherent sources such as stars and bulbs emit photons with random arrival times; lasers produce coherent beams."
+            },
+            {
+              "id": "5b5-l01-g-diffraction",
+              "type": "general",
+              "question": "Why is ray optics insufficient at the diffraction limit?",
+              "answer": "Diffraction is a wave effect; ray optics does not properly capture it."
+            },
+            {
+              "id": "5b5-l01-g-fnumber",
+              "type": "general",
+              "question": "What does the f-number measure?",
+              "answer": "Ratio of focal length to aperture diameter. Smaller f-numbers collect more light but are harder to engineer."
+            },
+            {
+              "id": "5b5-l01-g-na",
+              "type": "general",
+              "question": "What does numerical aperture describe?",
+              "answer": "The angular acceptance of a lens, determined by refractive index and marginal ray angle."
+            },
+            {
+              "id": "5b5-l01-g-tir",
+              "type": "general",
+              "question": "What conditions cause total internal reflection?",
+              "answer": "Light goes from higher to lower refractive index and the incidence angle exceeds the critical angle."
+            },
+            {
+              "id": "5b5-l01-g-critical",
+              "type": "general",
+              "question": "What happens below, at and above the critical angle?",
+              "answer": "Below: some light refracts; at: refracted light travels along the boundary; above: total internal reflection."
+            },
+            {
+              "id": "5b5-l01-g-mag",
+              "type": "general",
+              "question": "What does the sign and magnitude of transverse magnification tell you?",
+              "answer": "Positive is upright, negative is inverted; |M| > 1 is enlarged, |M| < 1 is reduced."
+            },
+            {
+              "id": "5b5-l01-g-ray",
+              "type": "general",
+              "question": "What two quantities specify a paraxial ray?",
+              "answer": "Transverse position x and slope angle θ relative to the optical axis."
+            },
+            {
+              "id": "5b5-l01-g-abcd-a",
+              "type": "general",
+              "question": "What does A in the ABCD matrix describe?",
+              "answer": "Change in output position with input position (spatial magnification when B = 0)."
+            },
+            {
+              "id": "5b5-l01-g-abcd-b",
+              "type": "general",
+              "question": "What does B describe?",
+              "answer": "Change in output position with input angle."
+            },
+            {
+              "id": "5b5-l01-g-abcd-c",
+              "type": "general",
+              "question": "What does C describe?",
+              "answer": "Change in output angle with input position."
+            },
+            {
+              "id": "5b5-l01-g-abcd-d",
+              "type": "general",
+              "question": "What does D describe?",
+              "answer": "Change in output angle with input angle."
+            },
+            {
+              "id": "5b5-l01-g-order",
+              "type": "general",
+              "question": "In what order are ray-transfer matrices multiplied?",
+              "answer": "The first optical element acts on the ray first and appears furthest right; the final element is furthest left."
+            },
+            {
+              "id": "5b5-l01-g-imaging",
+              "type": "general",
+              "question": "What does B = 0 imply?",
+              "answer": "Output position does not depend on input angle; A gives transverse magnification."
+            },
+            {
+              "id": "5b5-l01-g-chromatic",
+              "type": "general",
+              "question": "What causes chromatic aberration and how is it reduced?",
+              "answer": "Refractive index depends on wavelength, so focal length varies with wavelength. An achromat combines lenses to reduce it."
+            },
+            {
+              "id": "5b5-l01-g-spherical",
+              "type": "general",
+              "question": "What is spherical aberration?",
+              "answer": "Marginal rays through a spherical lens focus at a different position from paraxial rays."
+            },
+            {
+              "id": "5b5-l01-g-mirror",
+              "type": "general",
+              "question": "What mirror shape focuses incoming parallel rays without spherical aberration?",
+              "answer": "A paraboloidal mirror."
+            },
+            {
+              "id": "5b5-l01-g-astig",
+              "type": "general",
+              "question": "What is astigmatism?",
+              "answer": "Different focusing powers in the x and y directions. Cylindrical lenses can help correct it."
+            },
+            {
+              "id": "5b5-l01-g-coma",
+              "type": "general",
+              "question": "What is coma?",
+              "answer": "Off-axis image blur with a comet-like shape."
+            },
+            {
+              "id": "5b5-l01-g-field",
+              "type": "general",
+              "question": "What is curvature of field?",
+              "answer": "A flat object is imaged onto a curved surface."
+            },
+            {
+              "id": "5b5-l01-g-distortion",
+              "type": "general",
+              "question": "What are pincushion and barrel distortion?",
+              "answer": "Pincushion bows inward; barrel bows outward."
+            },
+            {
+              "id": "5b5-l01-g-phase",
+              "type": "general",
+              "question": "Do lenses affect phase as well as ray direction?",
+              "answer": "Yes. Phase changes with the optical path through the lens."
+            },
+            {
+              "id": "5b5-l01-e-energy",
+              "type": "equation",
+              "question": "State the equation for photon energy.",
+              "answer": "E = hν = ℏω",
+              "detail": "ℏ = h/(2π); ω is angular frequency."
+            },
+            {
+              "id": "5b5-l01-e-momentum",
+              "type": "equation",
+              "question": "State the equation for photon momentum in vacuum.",
+              "answer": "p = E/c = h/λ = ℏk",
+              "detail": "λ is the vacuum wavelength in this expression."
+            },
+            {
+              "id": "5b5-l01-e-disp",
+              "type": "equation",
+              "question": "State the equation for vacuum dispersion relation.",
+              "answer": "c = λν",
+              "detail": "Free-space propagation."
+            },
+            {
+              "id": "5b5-l01-e-freq",
+              "type": "equation",
+              "question": "State the equation for frequency and period.",
+              "answer": "ν = 1/T",
+              "detail": "Definition of frequency."
+            },
+            {
+              "id": "5b5-l01-e-flux",
+              "type": "equation",
+              "question": "State the equation for photon rate in a beam.",
+              "answer": "Φ = P/(hν)",
+              "detail": "Here Φ is photons per second, not per unit area (compare Lecture 7)."
+            },
+            {
+              "id": "5b5-l01-e-speed",
+              "type": "equation",
+              "question": "State the equation for light speed in matter.",
+              "answer": "v = c/n",
+              "detail": "c is vacuum speed."
+            },
+            {
+              "id": "5b5-l01-e-abs",
+              "type": "equation",
+              "question": "State the equation for transmission through an absorbing length.",
+              "answer": "Transmission fraction = exp(−αL)",
+              "detail": "α is the intensity/energy absorption coefficient."
+            },
+            {
+              "id": "5b5-l01-e-snell",
+              "type": "equation",
+              "question": "State the equation for snell’s law.",
+              "answer": "n₁ sin θᵢ = n₂ sin θₜ",
+              "detail": "Paraxial approximation: n₁θᵢ ≈ n₂θₜ."
+            },
+            {
+              "id": "5b5-l01-e-fnum",
+              "type": "equation",
+              "question": "State the equation for f-number.",
+              "answer": "f/# = f/d",
+              "detail": "d is lens aperture diameter."
+            },
+            {
+              "id": "5b5-l01-e-na",
+              "type": "equation",
+              "question": "State the equation for numerical aperture.",
+              "answer": "NA = n sin α",
+              "detail": "Here α is the marginal ray angle, not absorption."
+            },
+            {
+              "id": "5b5-l01-e-lens",
+              "type": "equation",
+              "question": "State the equation for thin lens law.",
+              "answer": "1/dₒ + 1/dᵢ = 1/f",
+              "detail": "Use consistent signed distances."
+            },
+            {
+              "id": "5b5-l01-e-mag",
+              "type": "equation",
+              "question": "State the equation for transverse magnification.",
+              "answer": "M = −dᵢ/dₒ",
+              "detail": "Image-to-object height ratio."
+            },
+            {
+              "id": "5b5-l01-e-critical",
+              "type": "equation",
+              "question": "State the equation for critical angle.",
+              "answer": "θ꜀ = arcsin(n₂/n₁)",
+              "detail": "For n₁ > n₂; follows from Snell’s law with θₜ = 90°."
+            },
+            {
+              "id": "5b5-l01-e-maker",
+              "type": "equation",
+              "question": "State the equation for thin lensmaker formula in air.",
+              "answer": "1/f = (n − 1)(1/R₁ − 1/R₂)",
+              "detail": "Signed radii of curvature."
+            },
+            {
+              "id": "5b5-l01-e-abcd",
+              "type": "equation",
+              "question": "State the equation for abcd ray transfer.",
+              "answer": "[xₒᵤₜ, θₒᵤₜ]ᵀ = [A B; C D][xᵢₙ, θᵢₙ]ᵀ",
+              "detail": "A, B, C and D are the four response derivatives."
+            },
+            {
+              "id": "5b5-l01-e-free",
+              "type": "equation",
+              "question": "State the equation for free-space ray matrix.",
+              "answer": "O = [1 z; 0 1]",
+              "detail": "z is propagation distance."
+            },
+            {
+              "id": "5b5-l01-e-interface",
+              "type": "equation",
+              "question": "State the equation for planar refraction ray matrix.",
+              "answer": "O = [1 0; 0 n₁/n₂]",
+              "detail": "Paraxial refraction at a planar interface."
+            },
+            {
+              "id": "5b5-l01-e-thin",
+              "type": "equation",
+              "question": "State the equation for thin lens ray matrix.",
+              "answer": "O = [1 0; −1/f 1]",
+              "detail": "Paraxial optics."
+            },
+            {
+              "id": "5b5-l01-e-mirror",
+              "type": "equation",
+              "question": "State the equation for curved mirror ray matrix.",
+              "answer": "O = [1 0; −2/R 1]",
+              "detail": "R is mirror radius of curvature under the notes’ convention."
+            },
+            {
+              "id": "5b5-l01-e-phase",
+              "type": "equation",
+              "question": "State the equation for propagation phase.",
+              "answer": "Δφ = kL",
+              "detail": "Phase accumulated over propagation length L."
+            },
+            {
+              "id": "5b5-l01-e-lensphase",
+              "type": "equation",
+              "question": "State the equation for lens phase change.",
+              "answer": "Δφₗₑₙₛ = (n − 1)kΛ(x,y)",
+              "detail": "Λ is lens thickness. Notes mark this as not for memorisation."
+            },
+            {
+              "id": "5b5-l01-e-contact",
+              "type": "equation",
+              "question": "State the equation for combined focal length of two contacting thin lenses.",
+              "answer": "1/fₜₒₜ = 1/f₁ + 1/f₂",
+              "detail": "For lenses in contact."
+            },
+            {
+              "id": "5b5-l01-e-chromatic",
+              "type": "equation",
+              "question": "State the equation for wavelength-dependent lensmaker formula.",
+              "answer": "1/f(λ) = (n(λ) − 1)(1/R₁ − 1/R₂)",
+              "detail": "Chromatic aberration."
+            },
+            {
+              "id": "5b5-l01-e-shape",
+              "type": "equation",
+              "question": "State the equation for lens shape factor.",
+              "answer": "q = (R₂ + R₁)/(R₂ − R₁)",
+              "detail": "q = 0 symmetric; q = ±1 plano-convex; |q| > 1 meniscus."
+            },
+            {
+              "id": "5b5-l01-e-angle",
+              "type": "equation",
+              "question": "State the equation for paraxial surface angle.",
+              "answer": "θₛ ≈ x/R",
+              "detail": "Small-angle geometry for curved interface."
+            }
+          ],
+          "equations": [
+            {
+              "id": "5b5-l01-e-energy",
+              "name": "Photon energy",
+              "formula": "E = hν = ℏω",
+              "context": "ℏ = h/(2π); ω is angular frequency."
+            },
+            {
+              "id": "5b5-l01-e-momentum",
+              "name": "Photon momentum in vacuum",
+              "formula": "p = E/c = h/λ = ℏk",
+              "context": "λ is the vacuum wavelength in this expression."
+            },
+            {
+              "id": "5b5-l01-e-disp",
+              "name": "Vacuum dispersion relation",
+              "formula": "c = λν",
+              "context": "Free-space propagation."
+            },
+            {
+              "id": "5b5-l01-e-freq",
+              "name": "Frequency and period",
+              "formula": "ν = 1/T",
+              "context": "Definition of frequency."
+            },
+            {
+              "id": "5b5-l01-e-flux",
+              "name": "Photon rate in a beam",
+              "formula": "Φ = P/(hν)",
+              "context": "Here Φ is photons per second, not per unit area (compare Lecture 7)."
+            },
+            {
+              "id": "5b5-l01-e-speed",
+              "name": "Light speed in matter",
+              "formula": "v = c/n",
+              "context": "c is vacuum speed."
+            },
+            {
+              "id": "5b5-l01-e-abs",
+              "name": "Transmission through an absorbing length",
+              "formula": "Transmission fraction = exp(−αL)",
+              "context": "α is the intensity/energy absorption coefficient."
+            },
+            {
+              "id": "5b5-l01-e-snell",
+              "name": "Snell’s law",
+              "formula": "n₁ sin θᵢ = n₂ sin θₜ",
+              "context": "Paraxial approximation: n₁θᵢ ≈ n₂θₜ."
+            },
+            {
+              "id": "5b5-l01-e-fnum",
+              "name": "F-number",
+              "formula": "f/# = f/d",
+              "context": "d is lens aperture diameter."
+            },
+            {
+              "id": "5b5-l01-e-na",
+              "name": "Numerical aperture",
+              "formula": "NA = n sin α",
+              "context": "Here α is the marginal ray angle, not absorption."
+            },
+            {
+              "id": "5b5-l01-e-lens",
+              "name": "Thin lens law",
+              "formula": "1/dₒ + 1/dᵢ = 1/f",
+              "context": "Use consistent signed distances."
+            },
+            {
+              "id": "5b5-l01-e-mag",
+              "name": "Transverse magnification",
+              "formula": "M = −dᵢ/dₒ",
+              "context": "Image-to-object height ratio."
+            },
+            {
+              "id": "5b5-l01-e-critical",
+              "name": "Critical angle",
+              "formula": "θ꜀ = arcsin(n₂/n₁)",
+              "context": "For n₁ > n₂; follows from Snell’s law with θₜ = 90°."
+            },
+            {
+              "id": "5b5-l01-e-maker",
+              "name": "Thin lensmaker formula in air",
+              "formula": "1/f = (n − 1)(1/R₁ − 1/R₂)",
+              "context": "Signed radii of curvature."
+            },
+            {
+              "id": "5b5-l01-e-abcd",
+              "name": "ABCD ray transfer",
+              "formula": "[xₒᵤₜ, θₒᵤₜ]ᵀ = [A B; C D][xᵢₙ, θᵢₙ]ᵀ",
+              "context": "A, B, C and D are the four response derivatives."
+            },
+            {
+              "id": "5b5-l01-e-free",
+              "name": "Free-space ray matrix",
+              "formula": "O = [1 z; 0 1]",
+              "context": "z is propagation distance."
+            },
+            {
+              "id": "5b5-l01-e-interface",
+              "name": "Planar refraction ray matrix",
+              "formula": "O = [1 0; 0 n₁/n₂]",
+              "context": "Paraxial refraction at a planar interface."
+            },
+            {
+              "id": "5b5-l01-e-thin",
+              "name": "Thin lens ray matrix",
+              "formula": "O = [1 0; −1/f 1]",
+              "context": "Paraxial optics."
+            },
+            {
+              "id": "5b5-l01-e-mirror",
+              "name": "Curved mirror ray matrix",
+              "formula": "O = [1 0; −2/R 1]",
+              "context": "R is mirror radius of curvature under the notes’ convention."
+            },
+            {
+              "id": "5b5-l01-e-phase",
+              "name": "Propagation phase",
+              "formula": "Δφ = kL",
+              "context": "Phase accumulated over propagation length L."
+            },
+            {
+              "id": "5b5-l01-e-lensphase",
+              "name": "Lens phase change",
+              "formula": "Δφₗₑₙₛ = (n − 1)kΛ(x,y)",
+              "context": "Λ is lens thickness. Notes mark this as not for memorisation."
+            },
+            {
+              "id": "5b5-l01-e-contact",
+              "name": "Combined focal length of two contacting thin lenses",
+              "formula": "1/fₜₒₜ = 1/f₁ + 1/f₂",
+              "context": "For lenses in contact."
+            },
+            {
+              "id": "5b5-l01-e-chromatic",
+              "name": "Wavelength-dependent lensmaker formula",
+              "formula": "1/f(λ) = (n(λ) − 1)(1/R₁ − 1/R₂)",
+              "context": "Chromatic aberration."
+            },
+            {
+              "id": "5b5-l01-e-shape",
+              "name": "Lens shape factor",
+              "formula": "q = (R₂ + R₁)/(R₂ − R₁)",
+              "context": "q = 0 symmetric; q = ±1 plano-convex; |q| > 1 meniscus."
+            },
+            {
+              "id": "5b5-l01-e-angle",
+              "name": "Paraxial surface angle",
+              "formula": "θₛ ≈ x/R",
+              "context": "Small-angle geometry for curved interface."
+            }
+          ],
+          "variables": [
+            {
+              "symbol": "E",
+              "meaning": "Photon energy",
+              "units": "J",
+              "definition": "hν"
+            },
+            {
+              "symbol": "h",
+              "meaning": "Planck constant",
+              "units": "J·s",
+              "definition": "6.626 × 10⁻³⁴ (rounded; see flag)"
+            },
+            {
+              "symbol": "ℏ",
+              "meaning": "Reduced Planck constant",
+              "units": "J·s",
+              "definition": "h/(2π)"
+            },
+            {
+              "symbol": "ν",
+              "meaning": "Frequency",
+              "units": "Hz",
+              "definition": "1/T"
+            },
+            {
+              "symbol": "ω",
+              "meaning": "Angular frequency",
+              "units": "rad/s",
+              "definition": "2πν"
+            },
+            {
+              "symbol": "T",
+              "meaning": "Period",
+              "units": "s",
+              "definition": "1/ν"
+            },
+            {
+              "symbol": "p",
+              "meaning": "Photon momentum",
+              "units": "kg·m/s",
+              "definition": "E/c"
+            },
+            {
+              "symbol": "k",
+              "meaning": "Angular wavenumber",
+              "units": "rad/m",
+              "definition": "2π/λ"
+            },
+            {
+              "symbol": "λ",
+              "meaning": "Wavelength",
+              "units": "m",
+              "definition": "c/ν in vacuum"
+            },
+            {
+              "symbol": "c",
+              "meaning": "Speed of light in vacuum",
+              "units": "m/s",
+              "definition": "≈ 3 × 10⁸"
+            },
+            {
+              "symbol": "P",
+              "meaning": "Beam power",
+              "units": "W",
+              "definition": "Energy per time"
+            },
+            {
+              "symbol": "Φ",
+              "meaning": "Photon rate",
+              "units": "s⁻¹",
+              "definition": "P/(hν)"
+            },
+            {
+              "symbol": "v",
+              "meaning": "Light speed in medium",
+              "units": "m/s",
+              "definition": "c/n"
+            },
+            {
+              "symbol": "n, n₁, n₂",
+              "meaning": "Refractive indices",
+              "units": "1",
+              "definition": "c/v; material property"
+            },
+            {
+              "symbol": "α",
+              "meaning": "Absorption coefficient OR marginal angle",
+              "units": "m⁻¹ or rad",
+              "definition": "Context-dependent notation"
+            },
+            {
+              "symbol": "L, z",
+              "meaning": "Propagation length",
+              "units": "m",
+              "definition": "Physical distance"
+            },
+            {
+              "symbol": "θᵢ, θₜ, θ꜀",
+              "meaning": "Incident, transmitted, critical angles",
+              "units": "rad",
+              "definition": "Measured from interface normal"
+            },
+            {
+              "symbol": "f, f₁, f₂",
+              "meaning": "Focal length",
+              "units": "m",
+              "definition": "Lens property"
+            },
+            {
+              "symbol": "d",
+              "meaning": "Aperture diameter",
+              "units": "m",
+              "definition": "Physical diameter"
+            },
+            {
+              "symbol": "dₒ, dᵢ",
+              "meaning": "Object and image distance",
+              "units": "m",
+              "definition": "Signed distances in lens equation"
+            },
+            {
+              "symbol": "M",
+              "meaning": "Transverse magnification",
+              "units": "1",
+              "definition": "−dᵢ/dₒ"
+            },
+            {
+              "symbol": "NA",
+              "meaning": "Numerical aperture",
+              "units": "1",
+              "definition": "n sin α"
+            },
+            {
+              "symbol": "R, R₁, R₂",
+              "meaning": "Signed radii of curvature",
+              "units": "m",
+              "definition": "Surface geometry"
+            },
+            {
+              "symbol": "x, y",
+              "meaning": "Transverse coordinates",
+              "units": "m",
+              "definition": "Relative to optical axis"
+            },
+            {
+              "symbol": "θ",
+              "meaning": "Ray slope angle",
+              "units": "rad",
+              "definition": "Relative to optical axis"
+            },
+            {
+              "symbol": "A, D",
+              "meaning": "Position/angle response",
+              "units": "1",
+              "definition": "∂xₒᵤₜ/∂xᵢₙ, ∂θₒᵤₜ/∂θᵢₙ"
+            },
+            {
+              "symbol": "B",
+              "meaning": "Position response to angle",
+              "units": "m/rad",
+              "definition": "∂xₒᵤₜ/∂θᵢₙ"
+            },
+            {
+              "symbol": "C",
+              "meaning": "Angle response to position",
+              "units": "rad/m",
+              "definition": "∂θₒᵤₜ/∂xᵢₙ"
+            },
+            {
+              "symbol": "Λ",
+              "meaning": "Lens thickness",
+              "units": "m",
+              "definition": "Function of transverse position"
+            },
+            {
+              "symbol": "Δφ",
+              "meaning": "Phase shift",
+              "units": "rad",
+              "definition": "kL for propagation"
+            },
+            {
+              "symbol": "q",
+              "meaning": "Lens shape factor",
+              "units": "1",
+              "definition": "(R₂ + R₁)/(R₂ − R₁)"
+            }
+          ],
+          "flags": [
+            "The first page appears to write h = 6.626 × 10⁻³⁹; Lecture 7 gives 10⁻³⁴. The latter is used here as an explicitly flagged correction.",
+            "Curved-interface ABCD matrix appears to omit 1/R in its lower-left entry; the final “thin lens with magnification” matrix also needs checking. Both are withheld from drills.",
+            "Notes compare M directly with 1 for size; magnitude |M| is the standard comparison, used explicitly here.",
+            "The note calls a shape factor near 0.7 plano-convex, although it also defines plano-convex as q = ±1. Check lecture slides before memorising."
+          ]
+        },
+        {
+          "id": "5b5-l02",
+          "number": 2,
+          "title": "Wave equations and Fresnel interfaces",
+          "page": 2,
+          "status": "First pass — full page reviewed",
+          "cards": [
+            {
+              "id": "5b5-l02-g-spatial",
+              "type": "general",
+              "question": "What is the distinction between wavelength and period?",
+              "answer": "Wavelength is spatial repetition; period is temporal repetition."
+            },
+            {
+              "id": "5b5-l02-g-phasevel",
+              "type": "general",
+              "question": "What is phase velocity?",
+              "answer": "Speed at which a point of constant phase moves."
+            },
+            {
+              "id": "5b5-l02-g-complex",
+              "type": "general",
+              "question": "Why use complex amplitudes for waves?",
+              "answer": "Waves of the same frequency can be added by adding their complex amplitudes, avoiding trigonometric expansion."
+            },
+            {
+              "id": "5b5-l02-g-kvec",
+              "type": "general",
+              "question": "What does the wave vector indicate?",
+              "answer": "Propagation direction and rate of phase change with distance."
+            },
+            {
+              "id": "5b5-l02-g-plane",
+              "type": "general",
+              "question": "Why are ideal plane waves not physically realisable?",
+              "answer": "Infinitely wide flat wavefronts imply infinite energy; real beams are localised."
+            },
+            {
+              "id": "5b5-l02-g-sourcefree",
+              "type": "general",
+              "question": "What assumptions simplify Maxwell’s equations to wave equations?",
+              "answer": "Source-free (ρ = 0 and J = 0) and homogeneous material."
+            },
+            {
+              "id": "5b5-l02-g-D",
+              "type": "general",
+              "question": "What is the electric displacement field?",
+              "answer": "D describes electric field response including material polarisation."
+            },
+            {
+              "id": "5b5-l02-g-impedance",
+              "type": "general",
+              "question": "What is intrinsic impedance?",
+              "answer": "Ratio of electric field to magnetic field strength in a travelling plane wave; 377 Ω in vacuum."
+            },
+            {
+              "id": "5b5-l02-g-fresnel",
+              "type": "general",
+              "question": "What are Fresnel equations used for?",
+              "answer": "Find reflected and transmitted field amplitudes at an interface."
+            },
+            {
+              "id": "5b5-l02-g-te",
+              "type": "general",
+              "question": "What is TE or s polarisation?",
+              "answer": "Electric field perpendicular to the plane of incidence."
+            },
+            {
+              "id": "5b5-l02-g-tm",
+              "type": "general",
+              "question": "What is TM or p polarisation?",
+              "answer": "Electric field parallel to the plane of incidence."
+            },
+            {
+              "id": "5b5-l02-g-boundary",
+              "type": "general",
+              "question": "Which field components must be continuous at a dielectric interface without surface currents?",
+              "answer": "Tangential electric and magnetic fields."
+            },
+            {
+              "id": "5b5-l02-g-rt",
+              "type": "general",
+              "question": "Why is transmittance not simply |t|²?",
+              "answer": "Transmitted power also depends on refractive index and propagation angle."
+            },
+            {
+              "id": "5b5-l02-g-brewster",
+              "type": "general",
+              "question": "What is Brewster’s angle?",
+              "answer": "Angle of incidence at which TM/p reflection vanishes; this does not generally occur for TE/s."
+            },
+            {
+              "id": "5b5-l02-g-phaseflip",
+              "type": "general",
+              "question": "When does normal-incidence reflection reverse the electric field phase?",
+              "answer": "For the notes’ convention, when nᵢ < nₜ, r is negative and phase shifts by π."
+            },
+            {
+              "id": "5b5-l02-e-1dwave",
+              "type": "equation",
+              "question": "State the equation for 1d electric wave equation.",
+              "answer": "∂²E/∂x² − με ∂²E/∂t² = 0",
+              "detail": "Homogeneous source-free medium."
+            },
+            {
+              "id": "5b5-l02-e-real",
+              "type": "equation",
+              "question": "State the equation for real travelling wave.",
+              "answer": "E(x,t) = A cos(kx − ωt − θ)",
+              "detail": "Propagation in +x."
+            },
+            {
+              "id": "5b5-l02-e-k",
+              "type": "equation",
+              "question": "State the equation for angular wavenumber.",
+              "answer": "k = 2π/λ",
+              "detail": "Radians per unit distance."
+            },
+            {
+              "id": "5b5-l02-e-wavenum",
+              "type": "equation",
+              "question": "State the equation for spatial frequency (notes’ α).",
+              "answer": "α = 1/λ",
+              "detail": "Cycles per unit length; unrelated to Lecture 1 absorption coefficient."
+            },
+            {
+              "id": "5b5-l02-e-omega",
+              "type": "equation",
+              "question": "State the equation for angular frequency.",
+              "answer": "ω = 2π/τ",
+              "detail": "τ is period in Lecture 2."
+            },
+            {
+              "id": "5b5-l02-e-nu",
+              "type": "equation",
+              "question": "State the equation for cyclical frequency.",
+              "answer": "ν = 1/τ",
+              "detail": "Cycles per second."
+            },
+            {
+              "id": "5b5-l02-e-vp",
+              "type": "equation",
+              "question": "State the equation for phase velocity.",
+              "answer": "v = λ/τ = λν = ω/k = 1/√(με)",
+              "detail": "Homogeneous nondispersive wave equation."
+            },
+            {
+              "id": "5b5-l02-e-delay",
+              "type": "equation",
+              "question": "State the equation for propagation delay.",
+              "answer": "T = d/v",
+              "detail": "d is travel distance."
+            },
+            {
+              "id": "5b5-l02-e-phase",
+              "type": "equation",
+              "question": "State the equation for wave phase.",
+              "answer": "φ(x,t) = kx − ωt − θ",
+              "detail": "ω = −∂φ/∂t; k = ∂φ/∂x."
+            },
+            {
+              "id": "5b5-l02-e-localv",
+              "type": "equation",
+              "question": "State the equation for local phase velocity.",
+              "answer": "v = −(∂φ/∂t)/(∂φ/∂x)",
+              "detail": "Follows from constant phase."
+            },
+            {
+              "id": "5b5-l02-e-complex",
+              "type": "equation",
+              "question": "State the equation for complex wave.",
+              "answer": "E(x,t) = E₀ exp[i(kx − ωt)]",
+              "detail": "E₀ = A exp(−iθ); physical field is the real part."
+            },
+            {
+              "id": "5b5-l02-e-3dwave",
+              "type": "equation",
+              "question": "State the equation for 3d electric wave equation.",
+              "answer": "∇²E − με ∂²E/∂t² = 0",
+              "detail": "Derived from Maxwell’s equations."
+            },
+            {
+              "id": "5b5-l02-e-3dsol",
+              "type": "equation",
+              "question": "State the equation for 3d plane wave.",
+              "answer": "E(r,t) = E₀ exp[i(k·r − ωt)]",
+              "detail": "k·r = kₓx + kᵧy + k_z z."
+            },
+            {
+              "id": "5b5-l02-e-disp",
+              "type": "equation",
+              "question": "State the equation for wave-vector dispersion.",
+              "answer": "k² = kₓ² + kᵧ² + k_z² = μεω²",
+              "detail": "Homogeneous isotropic medium."
+            },
+            {
+              "id": "5b5-l02-e-gauss",
+              "type": "equation",
+              "question": "State the equation for localised beam profile (illustrative).",
+              "answer": "E(x,y,z,t) = E₀ exp[−(x²+y²)/w²] exp[i(kz−ωt)]",
+              "detail": "Illustrative Gaussian envelope, not a full propagating Gaussian beam solution."
+            },
+            {
+              "id": "5b5-l02-e-max1",
+              "type": "equation",
+              "question": "State the equation for gauss’s electric law.",
+              "answer": "∇·D = ρ",
+              "detail": "D = εE; ε = ε₀εᵣ."
+            },
+            {
+              "id": "5b5-l02-e-max2",
+              "type": "equation",
+              "question": "State the equation for gauss’s magnetic law.",
+              "answer": "∇·B = 0",
+              "detail": "No magnetic monopoles."
+            },
+            {
+              "id": "5b5-l02-e-max3",
+              "type": "equation",
+              "question": "State the equation for faraday’s law.",
+              "answer": "∇×E = −∂B/∂t",
+              "detail": "Changing magnetic field produces electric circulation."
+            },
+            {
+              "id": "5b5-l02-e-max4",
+              "type": "equation",
+              "question": "State the equation for ampère–maxwell law.",
+              "answer": "∇×H = J + ∂D/∂t",
+              "detail": "B = μH; μ = μ₀μᵣ."
+            },
+            {
+              "id": "5b5-l02-e-waveh",
+              "type": "equation",
+              "question": "State the equation for magnetic wave equation.",
+              "answer": "∇²H = με ∂²H/∂t²",
+              "detail": "Source-free homogeneous medium."
+            },
+            {
+              "id": "5b5-l02-e-imp",
+              "type": "equation",
+              "question": "State the equation for intrinsic impedance.",
+              "answer": "η = √(μ/ε) = E₀ₓ/H₀ᵧ",
+              "detail": "Vacuum ≈ 377 Ω."
+            },
+            {
+              "id": "5b5-l02-e-r",
+              "type": "equation",
+              "question": "State the equation for field reflection coefficient.",
+              "answer": "r = Eᵣ/Eᵢ",
+              "detail": "Complex field amplitude ratio."
+            },
+            {
+              "id": "5b5-l02-e-t",
+              "type": "equation",
+              "question": "State the equation for field transmission coefficient.",
+              "answer": "t = Eₜ/Eᵢ",
+              "detail": "Complex field amplitude ratio."
+            },
+            {
+              "id": "5b5-l02-e-rs",
+              "type": "equation",
+              "question": "State the equation for te fresnel reflection.",
+              "answer": "r⊥ = (nᵢ cos θᵢ − nₜ cos θₜ)/(nᵢ cos θᵢ + nₜ cos θₜ)",
+              "detail": "Notes’ field convention."
+            },
+            {
+              "id": "5b5-l02-e-ts",
+              "type": "equation",
+              "question": "State the equation for te fresnel transmission.",
+              "answer": "t⊥ = 2nᵢ cos θᵢ/(nᵢ cos θᵢ + nₜ cos θₜ)",
+              "detail": "Electric field perpendicular to incidence plane."
+            },
+            {
+              "id": "5b5-l02-e-rp",
+              "type": "equation",
+              "question": "State the equation for tm fresnel reflection.",
+              "answer": "r∥ = (nᵢ cos θₜ − nₜ cos θᵢ)/(nᵢ cos θₜ + nₜ cos θᵢ)",
+              "detail": "Sign convention as implied by simplified form in notes; see flag."
+            },
+            {
+              "id": "5b5-l02-e-tp",
+              "type": "equation",
+              "question": "State the equation for tm fresnel transmission.",
+              "answer": "t∥ = 2nᵢ cos θᵢ/(nᵢ cos θₜ + nₜ cos θᵢ)",
+              "detail": "Electric field parallel to incidence plane."
+            },
+            {
+              "id": "5b5-l02-e-I",
+              "type": "equation",
+              "question": "State the equation for plane-wave intensity.",
+              "answer": "I = (nε₀c₀/2)|E|²",
+              "detail": "Nonmagnetic lossless medium; peak field phasor convention."
+            },
+            {
+              "id": "5b5-l02-e-R",
+              "type": "equation",
+              "question": "State the equation for power reflectance.",
+              "answer": "R = |r|²",
+              "detail": "Reflected power / incident power."
+            },
+            {
+              "id": "5b5-l02-e-T",
+              "type": "equation",
+              "question": "State the equation for power transmittance.",
+              "answer": "T = (nₜ cos θₜ)/(nᵢ cos θᵢ) |t|²",
+              "detail": "Lossless nonmagnetic media."
+            },
+            {
+              "id": "5b5-l02-e-conserve",
+              "type": "equation",
+              "question": "State the equation for power conservation.",
+              "answer": "R + T = 1",
+              "detail": "Lossless interface."
+            },
+            {
+              "id": "5b5-l02-e-brewster",
+              "type": "equation",
+              "question": "State the equation for brewster angle.",
+              "answer": "θᴮ = arctan(nₜ/nᵢ)",
+              "detail": "r∥ = 0."
+            },
+            {
+              "id": "5b5-l02-e-critical",
+              "type": "equation",
+              "question": "State the equation for critical angle.",
+              "answer": "θ꜀ = arcsin(nₜ/nᵢ)",
+              "detail": "Requires nᵢ > nₜ."
+            },
+            {
+              "id": "5b5-l02-e-rho",
+              "type": "equation",
+              "question": "State the equation for simplified fresnel index ratio.",
+              "answer": "ρ = nₜ/nᵢ",
+              "detail": "Here ρ is not charge density."
+            },
+            {
+              "id": "5b5-l02-e-m",
+              "type": "equation",
+              "question": "State the equation for simplified fresnel beam ratio.",
+              "answer": "m = cos θₜ/cos θᵢ",
+              "detail": "Ratio used in notes."
+            },
+            {
+              "id": "5b5-l02-e-simple-rs",
+              "type": "equation",
+              "question": "State the equation for simplified te reflection.",
+              "answer": "r⊥ = (1 − ρm)/(1 + ρm)",
+              "detail": "Equivalent to full TE form."
+            },
+            {
+              "id": "5b5-l02-e-simple-ts",
+              "type": "equation",
+              "question": "State the equation for simplified te transmission.",
+              "answer": "t⊥ = 2/(1 + ρm)",
+              "detail": "Equivalent to full TE form."
+            },
+            {
+              "id": "5b5-l02-e-simple-rp",
+              "type": "equation",
+              "question": "State the equation for simplified tm reflection.",
+              "answer": "r∥ = (m − ρ)/(m + ρ)",
+              "detail": "Notes’ sign convention."
+            },
+            {
+              "id": "5b5-l02-e-simple-tp",
+              "type": "equation",
+              "question": "State the equation for simplified tm transmission.",
+              "answer": "t∥ = 2/(m + ρ)",
+              "detail": "Equivalent to full TM form."
+            },
+            {
+              "id": "5b5-l02-e-simple-T",
+              "type": "equation",
+              "question": "State the equation for simplified transmittance.",
+              "answer": "T = ρm|t|²",
+              "detail": "Equivalent to full power form."
+            },
+            {
+              "id": "5b5-l02-e-normal",
+              "type": "equation",
+              "question": "State the equation for normal incidence reflection.",
+              "answer": "r = (nᵢ − nₜ)/(nᵢ + nₜ)",
+              "detail": "Notes’ field convention."
+            }
+          ],
+          "equations": [
+            {
+              "id": "5b5-l02-e-1dwave",
+              "name": "1D electric wave equation",
+              "formula": "∂²E/∂x² − με ∂²E/∂t² = 0",
+              "context": "Homogeneous source-free medium."
+            },
+            {
+              "id": "5b5-l02-e-real",
+              "name": "Real travelling wave",
+              "formula": "E(x,t) = A cos(kx − ωt − θ)",
+              "context": "Propagation in +x."
+            },
+            {
+              "id": "5b5-l02-e-k",
+              "name": "Angular wavenumber",
+              "formula": "k = 2π/λ",
+              "context": "Radians per unit distance."
+            },
+            {
+              "id": "5b5-l02-e-wavenum",
+              "name": "Spatial frequency (notes’ α)",
+              "formula": "α = 1/λ",
+              "context": "Cycles per unit length; unrelated to Lecture 1 absorption coefficient."
+            },
+            {
+              "id": "5b5-l02-e-omega",
+              "name": "Angular frequency",
+              "formula": "ω = 2π/τ",
+              "context": "τ is period in Lecture 2."
+            },
+            {
+              "id": "5b5-l02-e-nu",
+              "name": "Cyclical frequency",
+              "formula": "ν = 1/τ",
+              "context": "Cycles per second."
+            },
+            {
+              "id": "5b5-l02-e-vp",
+              "name": "Phase velocity",
+              "formula": "v = λ/τ = λν = ω/k = 1/√(με)",
+              "context": "Homogeneous nondispersive wave equation."
+            },
+            {
+              "id": "5b5-l02-e-delay",
+              "name": "Propagation delay",
+              "formula": "T = d/v",
+              "context": "d is travel distance."
+            },
+            {
+              "id": "5b5-l02-e-phase",
+              "name": "Wave phase",
+              "formula": "φ(x,t) = kx − ωt − θ",
+              "context": "ω = −∂φ/∂t; k = ∂φ/∂x."
+            },
+            {
+              "id": "5b5-l02-e-localv",
+              "name": "Local phase velocity",
+              "formula": "v = −(∂φ/∂t)/(∂φ/∂x)",
+              "context": "Follows from constant phase."
+            },
+            {
+              "id": "5b5-l02-e-complex",
+              "name": "Complex wave",
+              "formula": "E(x,t) = E₀ exp[i(kx − ωt)]",
+              "context": "E₀ = A exp(−iθ); physical field is the real part."
+            },
+            {
+              "id": "5b5-l02-e-3dwave",
+              "name": "3D electric wave equation",
+              "formula": "∇²E − με ∂²E/∂t² = 0",
+              "context": "Derived from Maxwell’s equations."
+            },
+            {
+              "id": "5b5-l02-e-3dsol",
+              "name": "3D plane wave",
+              "formula": "E(r,t) = E₀ exp[i(k·r − ωt)]",
+              "context": "k·r = kₓx + kᵧy + k_z z."
+            },
+            {
+              "id": "5b5-l02-e-disp",
+              "name": "Wave-vector dispersion",
+              "formula": "k² = kₓ² + kᵧ² + k_z² = μεω²",
+              "context": "Homogeneous isotropic medium."
+            },
+            {
+              "id": "5b5-l02-e-gauss",
+              "name": "Localised beam profile (illustrative)",
+              "formula": "E(x,y,z,t) = E₀ exp[−(x²+y²)/w²] exp[i(kz−ωt)]",
+              "context": "Illustrative Gaussian envelope, not a full propagating Gaussian beam solution."
+            },
+            {
+              "id": "5b5-l02-e-max1",
+              "name": "Gauss’s electric law",
+              "formula": "∇·D = ρ",
+              "context": "D = εE; ε = ε₀εᵣ."
+            },
+            {
+              "id": "5b5-l02-e-max2",
+              "name": "Gauss’s magnetic law",
+              "formula": "∇·B = 0",
+              "context": "No magnetic monopoles."
+            },
+            {
+              "id": "5b5-l02-e-max3",
+              "name": "Faraday’s law",
+              "formula": "∇×E = −∂B/∂t",
+              "context": "Changing magnetic field produces electric circulation."
+            },
+            {
+              "id": "5b5-l02-e-max4",
+              "name": "Ampère–Maxwell law",
+              "formula": "∇×H = J + ∂D/∂t",
+              "context": "B = μH; μ = μ₀μᵣ."
+            },
+            {
+              "id": "5b5-l02-e-waveh",
+              "name": "Magnetic wave equation",
+              "formula": "∇²H = με ∂²H/∂t²",
+              "context": "Source-free homogeneous medium."
+            },
+            {
+              "id": "5b5-l02-e-imp",
+              "name": "Intrinsic impedance",
+              "formula": "η = √(μ/ε) = E₀ₓ/H₀ᵧ",
+              "context": "Vacuum ≈ 377 Ω."
+            },
+            {
+              "id": "5b5-l02-e-r",
+              "name": "Field reflection coefficient",
+              "formula": "r = Eᵣ/Eᵢ",
+              "context": "Complex field amplitude ratio."
+            },
+            {
+              "id": "5b5-l02-e-t",
+              "name": "Field transmission coefficient",
+              "formula": "t = Eₜ/Eᵢ",
+              "context": "Complex field amplitude ratio."
+            },
+            {
+              "id": "5b5-l02-e-rs",
+              "name": "TE Fresnel reflection",
+              "formula": "r⊥ = (nᵢ cos θᵢ − nₜ cos θₜ)/(nᵢ cos θᵢ + nₜ cos θₜ)",
+              "context": "Notes’ field convention."
+            },
+            {
+              "id": "5b5-l02-e-ts",
+              "name": "TE Fresnel transmission",
+              "formula": "t⊥ = 2nᵢ cos θᵢ/(nᵢ cos θᵢ + nₜ cos θₜ)",
+              "context": "Electric field perpendicular to incidence plane."
+            },
+            {
+              "id": "5b5-l02-e-rp",
+              "name": "TM Fresnel reflection",
+              "formula": "r∥ = (nᵢ cos θₜ − nₜ cos θᵢ)/(nᵢ cos θₜ + nₜ cos θᵢ)",
+              "context": "Sign convention as implied by simplified form in notes; see flag."
+            },
+            {
+              "id": "5b5-l02-e-tp",
+              "name": "TM Fresnel transmission",
+              "formula": "t∥ = 2nᵢ cos θᵢ/(nᵢ cos θₜ + nₜ cos θᵢ)",
+              "context": "Electric field parallel to incidence plane."
+            },
+            {
+              "id": "5b5-l02-e-I",
+              "name": "Plane-wave intensity",
+              "formula": "I = (nε₀c₀/2)|E|²",
+              "context": "Nonmagnetic lossless medium; peak field phasor convention."
+            },
+            {
+              "id": "5b5-l02-e-R",
+              "name": "Power reflectance",
+              "formula": "R = |r|²",
+              "context": "Reflected power / incident power."
+            },
+            {
+              "id": "5b5-l02-e-T",
+              "name": "Power transmittance",
+              "formula": "T = (nₜ cos θₜ)/(nᵢ cos θᵢ) |t|²",
+              "context": "Lossless nonmagnetic media."
+            },
+            {
+              "id": "5b5-l02-e-conserve",
+              "name": "Power conservation",
+              "formula": "R + T = 1",
+              "context": "Lossless interface."
+            },
+            {
+              "id": "5b5-l02-e-brewster",
+              "name": "Brewster angle",
+              "formula": "θᴮ = arctan(nₜ/nᵢ)",
+              "context": "r∥ = 0."
+            },
+            {
+              "id": "5b5-l02-e-critical",
+              "name": "Critical angle",
+              "formula": "θ꜀ = arcsin(nₜ/nᵢ)",
+              "context": "Requires nᵢ > nₜ."
+            },
+            {
+              "id": "5b5-l02-e-rho",
+              "name": "Simplified Fresnel index ratio",
+              "formula": "ρ = nₜ/nᵢ",
+              "context": "Here ρ is not charge density."
+            },
+            {
+              "id": "5b5-l02-e-m",
+              "name": "Simplified Fresnel beam ratio",
+              "formula": "m = cos θₜ/cos θᵢ",
+              "context": "Ratio used in notes."
+            },
+            {
+              "id": "5b5-l02-e-simple-rs",
+              "name": "Simplified TE reflection",
+              "formula": "r⊥ = (1 − ρm)/(1 + ρm)",
+              "context": "Equivalent to full TE form."
+            },
+            {
+              "id": "5b5-l02-e-simple-ts",
+              "name": "Simplified TE transmission",
+              "formula": "t⊥ = 2/(1 + ρm)",
+              "context": "Equivalent to full TE form."
+            },
+            {
+              "id": "5b5-l02-e-simple-rp",
+              "name": "Simplified TM reflection",
+              "formula": "r∥ = (m − ρ)/(m + ρ)",
+              "context": "Notes’ sign convention."
+            },
+            {
+              "id": "5b5-l02-e-simple-tp",
+              "name": "Simplified TM transmission",
+              "formula": "t∥ = 2/(m + ρ)",
+              "context": "Equivalent to full TM form."
+            },
+            {
+              "id": "5b5-l02-e-simple-T",
+              "name": "Simplified transmittance",
+              "formula": "T = ρm|t|²",
+              "context": "Equivalent to full power form."
+            },
+            {
+              "id": "5b5-l02-e-normal",
+              "name": "Normal incidence reflection",
+              "formula": "r = (nᵢ − nₜ)/(nᵢ + nₜ)",
+              "context": "Notes’ field convention."
+            }
+          ],
+          "variables": [
+            {
+              "symbol": "E, E₀, Eᵢ, Eᵣ, Eₜ",
+              "meaning": "Electric field / complex amplitudes",
+              "units": "V/m",
+              "definition": "E₀ = A exp(−iθ); subscripts incident/reflected/transmitted"
+            },
+            {
+              "symbol": "A",
+              "meaning": "Peak field amplitude",
+              "units": "V/m",
+              "definition": "Amplitude of cosine"
+            },
+            {
+              "symbol": "x, y, z, r",
+              "meaning": "Spatial coordinates / position vector",
+              "units": "m",
+              "definition": "Location of field measurement"
+            },
+            {
+              "symbol": "t",
+              "meaning": "Time (or transmission coefficient)",
+              "units": "s or 1",
+              "definition": "Meaning depends on context"
+            },
+            {
+              "symbol": "μ, μ₀, μᵣ",
+              "meaning": "Permeability, vacuum and relative values",
+              "units": "H/m; μᵣ dimensionless",
+              "definition": "μ = μ₀μᵣ"
+            },
+            {
+              "symbol": "ε, ε₀, εᵣ",
+              "meaning": "Permittivity, vacuum and relative values",
+              "units": "F/m; εᵣ dimensionless",
+              "definition": "ε = ε₀εᵣ"
+            },
+            {
+              "symbol": "k, kₓ, kᵧ, k_z",
+              "meaning": "Wave vector magnitude/components",
+              "units": "rad/m",
+              "definition": "k = 2π/λ"
+            },
+            {
+              "symbol": "λ",
+              "meaning": "Wavelength",
+              "units": "m",
+              "definition": "v/ν"
+            },
+            {
+              "symbol": "ω",
+              "meaning": "Angular frequency",
+              "units": "rad/s",
+              "definition": "2πν"
+            },
+            {
+              "symbol": "ν",
+              "meaning": "Cyclical frequency",
+              "units": "Hz",
+              "definition": "1/τ"
+            },
+            {
+              "symbol": "τ",
+              "meaning": "Wave period",
+              "units": "s",
+              "definition": "1/ν"
+            },
+            {
+              "symbol": "φ, θ",
+              "meaning": "Phase and initial phase offset",
+              "units": "rad",
+              "definition": "φ = kx − ωt − θ"
+            },
+            {
+              "symbol": "v",
+              "meaning": "Phase velocity",
+              "units": "m/s",
+              "definition": "ω/k"
+            },
+            {
+              "symbol": "d",
+              "meaning": "Travel distance",
+              "units": "m",
+              "definition": "Physical separation"
+            },
+            {
+              "symbol": "w",
+              "meaning": "Gaussian beam radius",
+              "units": "m",
+              "definition": "Envelope scale"
+            },
+            {
+              "symbol": "D",
+              "meaning": "Electric displacement",
+              "units": "C/m²",
+              "definition": "εE"
+            },
+            {
+              "symbol": "B",
+              "meaning": "Magnetic flux density",
+              "units": "T",
+              "definition": "μH"
+            },
+            {
+              "symbol": "H",
+              "meaning": "Magnetic field strength",
+              "units": "A/m",
+              "definition": "B/μ"
+            },
+            {
+              "symbol": "ρ",
+              "meaning": "Charge density / refractive-index ratio",
+              "units": "C/m³ or 1",
+              "definition": "Charge per volume, or nₜ/nᵢ in Fresnel shorthand"
+            },
+            {
+              "symbol": "J",
+              "meaning": "Current density",
+              "units": "A/m²",
+              "definition": "Current per area"
+            },
+            {
+              "symbol": "η",
+              "meaning": "Intrinsic impedance",
+              "units": "Ω",
+              "definition": "√(μ/ε)"
+            },
+            {
+              "symbol": "nᵢ, nₜ, n",
+              "meaning": "Refractive indices",
+              "units": "1",
+              "definition": "Material properties"
+            },
+            {
+              "symbol": "θᵢ, θₜ, θᴮ, θ꜀",
+              "meaning": "Incidence, transmission, Brewster and critical angles",
+              "units": "rad",
+              "definition": "Interface angles"
+            },
+            {
+              "symbol": "r, t",
+              "meaning": "Field reflection / transmission coefficients",
+              "units": "1",
+              "definition": "Eᵣ/Eᵢ and Eₜ/Eᵢ"
+            },
+            {
+              "symbol": "R, T",
+              "meaning": "Power reflectance / transmittance",
+              "units": "1",
+              "definition": "Power ratios"
+            },
+            {
+              "symbol": "I",
+              "meaning": "Intensity",
+              "units": "W/m²",
+              "definition": "Power per area"
+            },
+            {
+              "symbol": "m",
+              "meaning": "Fresnel angle ratio",
+              "units": "1",
+              "definition": "cos θₜ/cos θᵢ"
+            }
+          ],
+          "flags": [
+            "The full handwritten TM reflection numerator appears inconsistent with the simplified formula on the same page. The displayed equation follows the simplified form; verify against the slides before relying on the sign.",
+            "The illustrative localised envelope is not an exact Gaussian beam propagation solution."
+          ]
+        },
+        {
+          "id": "5b5-l03",
+          "number": 3,
+          "title": "Maxwell’s equations and electromagnetic energy",
+          "page": 3,
+          "status": "Starter — opening section only",
+          "cards": [
+            {
+              "id": "5b5-l03-g-transverse",
+              "type": "general",
+              "question": "What does transverse mean?",
+              "answer": "No field oscillations along the direction of propagation."
+            },
+            {
+              "id": "5b5-l03-g-energy",
+              "type": "general",
+              "question": "How do electric and magnetic energy densities compare for a plane wave?",
+              "answer": "They are equal."
+            },
+            {
+              "id": "5b5-l03-g-poynting",
+              "type": "general",
+              "question": "What does the Poynting vector describe?",
+              "answer": "The rate and direction of electromagnetic energy flow per unit area."
+            },
+            {
+              "id": "5b5-l03-g-force",
+              "type": "general",
+              "question": "Why can magnetic forces often be neglected in light–matter interactions?",
+              "answer": "For nonrelativistic charges, their magnitude relative to electric force is bounded by v/c, which is small."
+            },
+            {
+              "id": "5b5-l03-e-maxwell",
+              "type": "equation",
+              "question": "State the equation for source-free maxwell equations.",
+              "answer": "∇·E = 0; ∇·B = 0; ∇×E = −∂B/∂t; ∇×B = με ∂E/∂t",
+              "detail": "Homogeneous source-free medium."
+            },
+            {
+              "id": "5b5-l03-e-wave",
+              "type": "equation",
+              "question": "State the equation for electric wave equation.",
+              "answer": "∇²E = με ∂²E/∂t²",
+              "detail": "Derived from Maxwell’s equations."
+            },
+            {
+              "id": "5b5-l03-e-mag",
+              "type": "equation",
+              "question": "State the equation for plane-wave magnetic field magnitude.",
+              "answer": "|B| = |E|/c",
+              "detail": "Here c denotes wave speed; in vacuum this is c₀."
+            },
+            {
+              "id": "5b5-l03-e-ue",
+              "type": "equation",
+              "question": "State the equation for electric energy density.",
+              "answer": "Uᴱ = ε|E|²/2",
+              "detail": "Instantaneous fields."
+            },
+            {
+              "id": "5b5-l03-e-ub",
+              "type": "equation",
+              "question": "State the equation for magnetic energy density.",
+              "answer": "Uᴮ = |B|²/(2μ)",
+              "detail": "Instantaneous fields."
+            },
+            {
+              "id": "5b5-l03-e-u",
+              "type": "equation",
+              "question": "State the equation for total plane-wave energy density.",
+              "answer": "U = Uᴱ + Uᴮ = ε|E|²",
+              "detail": "Using |B| = |E|/c."
+            },
+            {
+              "id": "5b5-l03-e-s",
+              "type": "equation",
+              "question": "State the equation for poynting vector.",
+              "answer": "S = E × H = (E × B)/μ",
+              "detail": "Energy flux vector."
+            }
+          ],
+          "equations": [
+            {
+              "id": "5b5-l03-e-maxwell",
+              "name": "Source-free Maxwell equations",
+              "formula": "∇·E = 0; ∇·B = 0; ∇×E = −∂B/∂t; ∇×B = με ∂E/∂t",
+              "context": "Homogeneous source-free medium."
+            },
+            {
+              "id": "5b5-l03-e-wave",
+              "name": "Electric wave equation",
+              "formula": "∇²E = με ∂²E/∂t²",
+              "context": "Derived from Maxwell’s equations."
+            },
+            {
+              "id": "5b5-l03-e-mag",
+              "name": "Plane-wave magnetic field magnitude",
+              "formula": "|B| = |E|/c",
+              "context": "Here c denotes wave speed; in vacuum this is c₀."
+            },
+            {
+              "id": "5b5-l03-e-ue",
+              "name": "Electric energy density",
+              "formula": "Uᴱ = ε|E|²/2",
+              "context": "Instantaneous fields."
+            },
+            {
+              "id": "5b5-l03-e-ub",
+              "name": "Magnetic energy density",
+              "formula": "Uᴮ = |B|²/(2μ)",
+              "context": "Instantaneous fields."
+            },
+            {
+              "id": "5b5-l03-e-u",
+              "name": "Total plane-wave energy density",
+              "formula": "U = Uᴱ + Uᴮ = ε|E|²",
+              "context": "Using |B| = |E|/c."
+            },
+            {
+              "id": "5b5-l03-e-s",
+              "name": "Poynting vector",
+              "formula": "S = E × H = (E × B)/μ",
+              "context": "Energy flux vector."
+            }
+          ],
+          "variables": [
+            {
+              "symbol": "E",
+              "meaning": "Electric field",
+              "units": "V/m",
+              "definition": "Field variable"
+            },
+            {
+              "symbol": "B",
+              "meaning": "Magnetic flux density",
+              "units": "T",
+              "definition": "μH"
+            },
+            {
+              "symbol": "H",
+              "meaning": "Magnetic field",
+              "units": "A/m",
+              "definition": "B/μ"
+            },
+            {
+              "symbol": "ε, μ",
+              "meaning": "Permittivity, permeability",
+              "units": "F/m, H/m",
+              "definition": "Medium properties"
+            },
+            {
+              "symbol": "c",
+              "meaning": "Wave speed",
+              "units": "m/s",
+              "definition": "1/√(με)"
+            },
+            {
+              "symbol": "Uᴱ, Uᴮ, U",
+              "meaning": "Energy densities",
+              "units": "J/m³",
+              "definition": "Energy per volume"
+            },
+            {
+              "symbol": "S",
+              "meaning": "Poynting vector",
+              "units": "W/m²",
+              "definition": "E × H"
+            },
+            {
+              "symbol": "ρ",
+              "meaning": "Charge density",
+              "units": "C/m³",
+              "definition": "Q/volume"
+            },
+            {
+              "symbol": "J",
+              "meaning": "Current density",
+              "units": "A/m²",
+              "definition": "Zero in source-free assumption"
+            },
+            {
+              "symbol": "v",
+              "meaning": "Charge velocity",
+              "units": "m/s",
+              "definition": "Particle velocity"
+            }
+          ],
+          "flags": [
+            "Handwritten magnetic-field vector equality is interpreted as a magnitude relation, because the field vectors are transverse to each other."
+          ]
+        },
+        {
+          "id": "5b5-l04",
+          "number": 4,
+          "title": "Polarisation and Jones vectors",
+          "page": 5,
+          "status": "Starter — opening section only",
+          "cards": [
+            {
+              "id": "5b5-l04-g-pol",
+              "type": "general",
+              "question": "What determines polarisation?",
+              "answer": "The relative amplitudes and phase of perpendicular electric-field components."
+            },
+            {
+              "id": "5b5-l04-g-linear",
+              "type": "general",
+              "question": "When is polarisation linear?",
+              "answer": "For two nonzero perpendicular components with relative phase 0 or π."
+            },
+            {
+              "id": "5b5-l04-g-circular",
+              "type": "general",
+              "question": "When is polarisation circular?",
+              "answer": "Equal component amplitudes and relative phase ±π/2."
+            },
+            {
+              "id": "5b5-l04-g-ellipse",
+              "type": "general",
+              "question": "When is polarisation elliptical?",
+              "answer": "In the general case when it is neither linear nor circular."
+            },
+            {
+              "id": "5b5-l04-g-hand",
+              "type": "general",
+              "question": "Which handedness convention do these notes use?",
+              "answer": "Hecht and Born & Wolf; viewing toward the source, counterclockwise is left-handed."
+            },
+            {
+              "id": "5b5-l04-g-jones",
+              "type": "general",
+              "question": "What does a Jones vector retain?",
+              "answer": "Relative amplitudes and phase, excluding the common time oscillation."
+            },
+            {
+              "id": "5b5-l04-e-ex",
+              "type": "equation",
+              "question": "State the equation for x-polarised field component.",
+              "answer": "Eₓ = E₀ₓ cos(kz − ωt)",
+              "detail": "Reference component."
+            },
+            {
+              "id": "5b5-l04-e-ey",
+              "type": "equation",
+              "question": "State the equation for y-polarised field component.",
+              "answer": "Eᵧ = E₀ᵧ cos(kz − ωt + δ)",
+              "detail": "Relative phase δ."
+            },
+            {
+              "id": "5b5-l04-e-linear",
+              "type": "equation",
+              "question": "State the equation for linear polarisation angle.",
+              "answer": "tan θ = ±E₀ᵧ/E₀ₓ",
+              "detail": "Sign determined by relative phase 0 or π."
+            },
+            {
+              "id": "5b5-l04-e-jones",
+              "type": "equation",
+              "question": "State the equation for jones vector.",
+              "answer": "J = [E₀ₓ, E₀ᵧ exp(iδ)]ᵀ",
+              "detail": "Column vector of complex component amplitudes."
+            },
+            {
+              "id": "5b5-l04-e-field",
+              "type": "equation",
+              "question": "State the equation for transverse electric field.",
+              "answer": "E = Eₓ x̂ + Eᵧ ŷ",
+              "detail": "Superposition of perpendicular components."
+            }
+          ],
+          "equations": [
+            {
+              "id": "5b5-l04-e-ex",
+              "name": "x-polarised field component",
+              "formula": "Eₓ = E₀ₓ cos(kz − ωt)",
+              "context": "Reference component."
+            },
+            {
+              "id": "5b5-l04-e-ey",
+              "name": "y-polarised field component",
+              "formula": "Eᵧ = E₀ᵧ cos(kz − ωt + δ)",
+              "context": "Relative phase δ."
+            },
+            {
+              "id": "5b5-l04-e-linear",
+              "name": "Linear polarisation angle",
+              "formula": "tan θ = ±E₀ᵧ/E₀ₓ",
+              "context": "Sign determined by relative phase 0 or π."
+            },
+            {
+              "id": "5b5-l04-e-jones",
+              "name": "Jones vector",
+              "formula": "J = [E₀ₓ, E₀ᵧ exp(iδ)]ᵀ",
+              "context": "Column vector of complex component amplitudes."
+            },
+            {
+              "id": "5b5-l04-e-field",
+              "name": "Transverse electric field",
+              "formula": "E = Eₓ x̂ + Eᵧ ŷ",
+              "context": "Superposition of perpendicular components."
+            }
+          ],
+          "variables": [
+            {
+              "symbol": "Eₓ, Eᵧ",
+              "meaning": "Field components",
+              "units": "V/m",
+              "definition": "Instantaneous electric field"
+            },
+            {
+              "symbol": "E₀ₓ, E₀ᵧ",
+              "meaning": "Component amplitudes",
+              "units": "V/m",
+              "definition": "Peak field amplitudes"
+            },
+            {
+              "symbol": "δ",
+              "meaning": "Relative phase",
+              "units": "rad",
+              "definition": "Phase difference between components"
+            },
+            {
+              "symbol": "θ",
+              "meaning": "Linear polarisation angle",
+              "units": "rad",
+              "definition": "arctan of signed amplitude ratio"
+            },
+            {
+              "symbol": "k",
+              "meaning": "Angular wavenumber",
+              "units": "rad/m",
+              "definition": "2π/λ"
+            },
+            {
+              "symbol": "ω",
+              "meaning": "Angular frequency",
+              "units": "rad/s",
+              "definition": "2πν"
+            },
+            {
+              "symbol": "z, t",
+              "meaning": "Position, time",
+              "units": "m, s",
+              "definition": "Wave coordinates"
+            },
+            {
+              "symbol": "J",
+              "meaning": "Jones vector",
+              "units": "V/m (or normalised)",
+              "definition": "Complex amplitudes"
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "5b5-l05",
+          "number": 5,
+          "title": "Gaussian beams",
+          "page": 6,
+          "status": "Starter — opening section only",
+          "cards": [
+            {
+              "id": "5b5-l05-g-gauss",
+              "type": "general",
+              "question": "What is a Gaussian beam?",
+              "answer": "A finite-width beam with a Gaussian transverse field envelope that spreads by diffraction."
+            },
+            {
+              "id": "5b5-l05-g-w",
+              "type": "general",
+              "question": "How is Gaussian beam radius defined?",
+              "answer": "At r = w, the intensity is I₀/e² and field amplitude is 1/e of peak."
+            },
+            {
+              "id": "5b5-l05-g-waist",
+              "type": "general",
+              "question": "What is the beam waist?",
+              "answer": "The minimum beam radius w₀, at z = 0."
+            },
+            {
+              "id": "5b5-l05-g-rayleigh",
+              "type": "general",
+              "question": "What is the Rayleigh range?",
+              "answer": "Distance from waist where beam radius increases to √2 w₀."
+            },
+            {
+              "id": "5b5-l05-g-confocal",
+              "type": "general",
+              "question": "What does the confocal parameter measure?",
+              "answer": "Depth of focus from −z₀ to +z₀."
+            },
+            {
+              "id": "5b5-l05-g-div",
+              "type": "general",
+              "question": "What is divergence half-angle?",
+              "answer": "Angle between beam axis and the edge of its far-field cone."
+            },
+            {
+              "id": "5b5-l05-e-profile",
+              "type": "equation",
+              "question": "State the equation for gaussian intensity profile.",
+              "answer": "I(r) = I₀ exp(−2r²/w²)",
+              "detail": "I₀ is on-axis peak intensity."
+            },
+            {
+              "id": "5b5-l05-e-width",
+              "type": "equation",
+              "question": "State the equation for beam radius with distance.",
+              "answer": "w(z) = w₀√[1 + (z/z₀)²]",
+              "detail": "z measured from waist."
+            },
+            {
+              "id": "5b5-l05-e-rayleigh",
+              "type": "equation",
+              "question": "State the equation for rayleigh range.",
+              "answer": "z₀ = πw₀²/λ",
+              "detail": "w(z₀) = √2 w₀."
+            },
+            {
+              "id": "5b5-l05-e-confocal",
+              "type": "equation",
+              "question": "State the equation for confocal parameter.",
+              "answer": "b = 2z₀",
+              "detail": "Depth of focus."
+            }
+          ],
+          "equations": [
+            {
+              "id": "5b5-l05-e-profile",
+              "name": "Gaussian intensity profile",
+              "formula": "I(r) = I₀ exp(−2r²/w²)",
+              "context": "I₀ is on-axis peak intensity."
+            },
+            {
+              "id": "5b5-l05-e-width",
+              "name": "Beam radius with distance",
+              "formula": "w(z) = w₀√[1 + (z/z₀)²]",
+              "context": "z measured from waist."
+            },
+            {
+              "id": "5b5-l05-e-rayleigh",
+              "name": "Rayleigh range",
+              "formula": "z₀ = πw₀²/λ",
+              "context": "w(z₀) = √2 w₀."
+            },
+            {
+              "id": "5b5-l05-e-confocal",
+              "name": "Confocal parameter",
+              "formula": "b = 2z₀",
+              "context": "Depth of focus."
+            }
+          ],
+          "variables": [
+            {
+              "symbol": "I, I₀",
+              "meaning": "Intensity, on-axis peak",
+              "units": "W/m²",
+              "definition": "I(r) from profile"
+            },
+            {
+              "symbol": "r",
+              "meaning": "Radial distance from beam centre",
+              "units": "m",
+              "definition": "Transverse coordinate"
+            },
+            {
+              "symbol": "w",
+              "meaning": "Beam radius",
+              "units": "m",
+              "definition": "1/e² intensity radius"
+            },
+            {
+              "symbol": "w₀",
+              "meaning": "Waist radius",
+              "units": "m",
+              "definition": "Minimum w"
+            },
+            {
+              "symbol": "z",
+              "meaning": "Axial distance from waist",
+              "units": "m",
+              "definition": "z = 0 at waist"
+            },
+            {
+              "symbol": "z₀",
+              "meaning": "Rayleigh range",
+              "units": "m",
+              "definition": "πw₀²/λ"
+            },
+            {
+              "symbol": "λ",
+              "meaning": "Wavelength",
+              "units": "m",
+              "definition": "Wavelength in propagation medium"
+            },
+            {
+              "symbol": "b",
+              "meaning": "Confocal parameter",
+              "units": "m",
+              "definition": "2z₀"
+            },
+            {
+              "symbol": "θ",
+              "meaning": "Divergence half-angle",
+              "units": "rad",
+              "definition": "Far-field beam angle"
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "5b5-l06",
+          "number": 6,
+          "title": "Optical resonators, interference and coherence",
+          "page": 7,
+          "status": "Starter — opening section only",
+          "cards": [
+            {
+              "id": "5b5-l06-g-res",
+              "type": "general",
+              "question": "What does an optical resonator do?",
+              "answer": "Traps light on a repeated path, allowing selected frequencies to build up by constructive interference."
+            },
+            {
+              "id": "5b5-l06-g-laser",
+              "type": "general",
+              "question": "What distinguishes a laser from a passive Fabry–Pérot filter?",
+              "answer": "The laser contains a gain medium between mirrors."
+            },
+            {
+              "id": "5b5-l06-g-coherence",
+              "type": "general",
+              "question": "What is coherence?",
+              "answer": "Predictability of relative phase over time or distance; coherent waves need not be in phase."
+            },
+            {
+              "id": "5b5-l06-g-construct",
+              "type": "general",
+              "question": "When is interference constructive or destructive?",
+              "answer": "cos δ = 1 is constructive; cos δ = −1 is destructive."
+            },
+            {
+              "id": "5b5-l06-g-linewidth",
+              "type": "general",
+              "question": "What is linewidth?",
+              "answer": "Width of the frequency range emitted by a source."
+            },
+            {
+              "id": "5b5-l06-e-int",
+              "type": "equation",
+              "question": "State the equation for two-wave interference intensity.",
+              "answer": "I = I₁ + I₂ + 2√(I₁I₂) cos δ",
+              "detail": "For overlapping waves with compatible polarisation."
+            },
+            {
+              "id": "5b5-l06-e-phase",
+              "type": "equation",
+              "question": "State the equation for relative phase from path difference.",
+              "answer": "δ = 2πΔL/λ = 2πνΔL/c",
+              "detail": "Vacuum in second expression."
+            },
+            {
+              "id": "5b5-l06-e-relative",
+              "type": "equation",
+              "question": "State the equation for relative phase.",
+              "answer": "δ = φ₂ − φ₁",
+              "detail": "Phase difference of two waves."
+            },
+            {
+              "id": "5b5-l06-e-equal",
+              "type": "equation",
+              "question": "State the equation for equal-intensity interference.",
+              "answer": "I = 2I₁(1 + cos δ)",
+              "detail": "At δ = 0: 4I₁; at δ = π: 0."
+            },
+            {
+              "id": "5b5-l06-e-trip",
+              "type": "equation",
+              "question": "State the equation for mirror round-trip distance.",
+              "answer": "ΔL = 2d",
+              "detail": "Mirror separation d."
+            },
+            {
+              "id": "5b5-l06-e-coh",
+              "type": "equation",
+              "question": "State the equation for coherence time estimate.",
+              "answer": "τ꜀ ≈ 1/Δν",
+              "detail": "Linewidth-dependent convention; notes use reciprocal approximation."
+            },
+            {
+              "id": "5b5-l06-e-mod",
+              "type": "equation",
+              "question": "State the equation for complex magnitude squared.",
+              "answer": "|E|² = EE*",
+              "detail": "Multiply by complex conjugate."
+            }
+          ],
+          "equations": [
+            {
+              "id": "5b5-l06-e-int",
+              "name": "Two-wave interference intensity",
+              "formula": "I = I₁ + I₂ + 2√(I₁I₂) cos δ",
+              "context": "For overlapping waves with compatible polarisation."
+            },
+            {
+              "id": "5b5-l06-e-phase",
+              "name": "Relative phase from path difference",
+              "formula": "δ = 2πΔL/λ = 2πνΔL/c",
+              "context": "Vacuum in second expression."
+            },
+            {
+              "id": "5b5-l06-e-relative",
+              "name": "Relative phase",
+              "formula": "δ = φ₂ − φ₁",
+              "context": "Phase difference of two waves."
+            },
+            {
+              "id": "5b5-l06-e-equal",
+              "name": "Equal-intensity interference",
+              "formula": "I = 2I₁(1 + cos δ)",
+              "context": "At δ = 0: 4I₁; at δ = π: 0."
+            },
+            {
+              "id": "5b5-l06-e-trip",
+              "name": "Mirror round-trip distance",
+              "formula": "ΔL = 2d",
+              "context": "Mirror separation d."
+            },
+            {
+              "id": "5b5-l06-e-coh",
+              "name": "Coherence time estimate",
+              "formula": "τ꜀ ≈ 1/Δν",
+              "context": "Linewidth-dependent convention; notes use reciprocal approximation."
+            },
+            {
+              "id": "5b5-l06-e-mod",
+              "name": "Complex magnitude squared",
+              "formula": "|E|² = EE*",
+              "context": "Multiply by complex conjugate."
+            }
+          ],
+          "variables": [
+            {
+              "symbol": "I, I₁, I₂",
+              "meaning": "Total and individual intensities",
+              "units": "W/m²",
+              "definition": "Power per area"
+            },
+            {
+              "symbol": "E, E*",
+              "meaning": "Field and complex conjugate",
+              "units": "V/m",
+              "definition": "Complex amplitude"
+            },
+            {
+              "symbol": "δ, φ₁, φ₂",
+              "meaning": "Relative and individual phases",
+              "units": "rad",
+              "definition": "δ = φ₂ − φ₁"
+            },
+            {
+              "symbol": "ΔL, d",
+              "meaning": "Path difference, mirror separation",
+              "units": "m",
+              "definition": "2d for round trip"
+            },
+            {
+              "symbol": "λ, ν",
+              "meaning": "Wavelength, frequency",
+              "units": "m, Hz",
+              "definition": "c = λν in vacuum"
+            },
+            {
+              "symbol": "c",
+              "meaning": "Vacuum light speed",
+              "units": "m/s",
+              "definition": "≈ 3 × 10⁸"
+            },
+            {
+              "symbol": "Δν",
+              "meaning": "Linewidth",
+              "units": "Hz",
+              "definition": "Frequency width"
+            },
+            {
+              "symbol": "τ꜀",
+              "meaning": "Coherence time",
+              "units": "s",
+              "definition": "≈ 1/Δν"
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "5b5-l07",
+          "number": 7,
+          "title": "Laser gain and modes",
+          "page": 9,
+          "status": "Starter — opening section only",
+          "cards": [
+            {
+              "id": "5b5-l07-g-cross",
+              "type": "general",
+              "question": "What does optical cross-section represent?",
+              "answer": "Effective area presented by an atom to a photon for a transition; measures interaction strength, not literal physical size."
+            },
+            {
+              "id": "5b5-l07-g-beer",
+              "type": "general",
+              "question": "What happens to light in an absorbing medium?",
+              "answer": "Its intensity decreases exponentially with propagation distance; a gain medium does the opposite."
+            },
+            {
+              "id": "5b5-l07-g-fsr",
+              "type": "general",
+              "question": "What is FSR and how does cavity length affect it?",
+              "answer": "Frequency separation between adjacent longitudinal modes; longer cavities have smaller FSR."
+            },
+            {
+              "id": "5b5-l07-g-pop",
+              "type": "general",
+              "question": "What is population inversion?",
+              "answer": "More atoms occupy the upper relevant energy state than the lower one."
+            },
+            {
+              "id": "5b5-l07-g-modes",
+              "type": "general",
+              "question": "How do longitudinal and transverse modes differ?",
+              "answer": "Longitudinal modes are permitted resonant frequencies; transverse modes are permitted beam shapes."
+            },
+            {
+              "id": "5b5-l07-e-I",
+              "type": "equation",
+              "question": "State the equation for optical intensity.",
+              "answer": "I = P/A",
+              "detail": "Power per area."
+            },
+            {
+              "id": "5b5-l07-e-flux",
+              "type": "equation",
+              "question": "State the equation for photon flux density.",
+              "answer": "Φ = I/(hν)",
+              "detail": "Photons per area per time, unlike the total photon rate in Lecture 1."
+            },
+            {
+              "id": "5b5-l07-e-stim",
+              "type": "equation",
+              "question": "State the equation for stimulated transition rate per atom.",
+              "answer": "W = σΦ = σI/(hν)",
+              "detail": "Cross-section times flux density."
+            },
+            {
+              "id": "5b5-l07-e-beer",
+              "type": "equation",
+              "question": "State the equation for beer–lambert law.",
+              "answer": "I(z) = I₀ exp(−αz)",
+              "detail": "Absorbing medium."
+            },
+            {
+              "id": "5b5-l07-e-fsr",
+              "type": "equation",
+              "question": "State the equation for free spectral range.",
+              "answer": "FSR = c/(2nd)",
+              "detail": "Notes’ nondispersive cavity formula."
+            },
+            {
+              "id": "5b5-l07-e-mode",
+              "type": "equation",
+              "question": "State the equation for longitudinal resonant frequency.",
+              "answer": "νₘ = m FSR",
+              "detail": "Integer mode index m."
+            },
+            {
+              "id": "5b5-l07-e-energy",
+              "type": "equation",
+              "question": "State the equation for photon energy.",
+              "answer": "E = hν = hc/λ",
+              "detail": "λ is vacuum wavelength."
+            }
+          ],
+          "equations": [
+            {
+              "id": "5b5-l07-e-I",
+              "name": "Optical intensity",
+              "formula": "I = P/A",
+              "context": "Power per area."
+            },
+            {
+              "id": "5b5-l07-e-flux",
+              "name": "Photon flux density",
+              "formula": "Φ = I/(hν)",
+              "context": "Photons per area per time, unlike the total photon rate in Lecture 1."
+            },
+            {
+              "id": "5b5-l07-e-stim",
+              "name": "Stimulated transition rate per atom",
+              "formula": "W = σΦ = σI/(hν)",
+              "context": "Cross-section times flux density."
+            },
+            {
+              "id": "5b5-l07-e-beer",
+              "name": "Beer–Lambert law",
+              "formula": "I(z) = I₀ exp(−αz)",
+              "context": "Absorbing medium."
+            },
+            {
+              "id": "5b5-l07-e-fsr",
+              "name": "Free spectral range",
+              "formula": "FSR = c/(2nd)",
+              "context": "Notes’ nondispersive cavity formula."
+            },
+            {
+              "id": "5b5-l07-e-mode",
+              "name": "Longitudinal resonant frequency",
+              "formula": "νₘ = m FSR",
+              "context": "Integer mode index m."
+            },
+            {
+              "id": "5b5-l07-e-energy",
+              "name": "Photon energy",
+              "formula": "E = hν = hc/λ",
+              "context": "λ is vacuum wavelength."
+            }
+          ],
+          "variables": [
+            {
+              "symbol": "I, I₀",
+              "meaning": "Intensity, initial intensity",
+              "units": "W/m²",
+              "definition": "P/A"
+            },
+            {
+              "symbol": "P",
+              "meaning": "Power",
+              "units": "W",
+              "definition": "Energy per time"
+            },
+            {
+              "symbol": "A",
+              "meaning": "Area",
+              "units": "m²",
+              "definition": "Beam area"
+            },
+            {
+              "symbol": "Φ",
+              "meaning": "Photon flux density",
+              "units": "m⁻² s⁻¹",
+              "definition": "I/(hν)"
+            },
+            {
+              "symbol": "σ",
+              "meaning": "Optical cross-section",
+              "units": "m²",
+              "definition": "Transition property"
+            },
+            {
+              "symbol": "W",
+              "meaning": "Stimulated transition rate per atom",
+              "units": "s⁻¹",
+              "definition": "σΦ"
+            },
+            {
+              "symbol": "h",
+              "meaning": "Planck constant",
+              "units": "J·s",
+              "definition": "6.626 × 10⁻³⁴"
+            },
+            {
+              "symbol": "ν, νₘ",
+              "meaning": "Frequency, resonant frequency",
+              "units": "Hz",
+              "definition": "νₘ = m FSR"
+            },
+            {
+              "symbol": "E",
+              "meaning": "Photon energy",
+              "units": "J",
+              "definition": "hν"
+            },
+            {
+              "symbol": "λ",
+              "meaning": "Vacuum wavelength",
+              "units": "m",
+              "definition": "c/ν"
+            },
+            {
+              "symbol": "α",
+              "meaning": "Absorption coefficient",
+              "units": "m⁻¹",
+              "definition": "Material property"
+            },
+            {
+              "symbol": "z, d",
+              "meaning": "Propagation length, cavity length",
+              "units": "m",
+              "definition": "Physical lengths"
+            },
+            {
+              "symbol": "n",
+              "meaning": "Refractive index",
+              "units": "1",
+              "definition": "Medium property"
+            },
+            {
+              "symbol": "FSR",
+              "meaning": "Free spectral range",
+              "units": "Hz",
+              "definition": "c/(2nd)"
+            },
+            {
+              "symbol": "m",
+              "meaning": "Longitudinal mode index",
+              "units": "1",
+              "definition": "Integer"
+            },
+            {
+              "symbol": "c",
+              "meaning": "Vacuum light speed",
+              "units": "m/s",
+              "definition": "≈ 3 × 10⁸"
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "5b5-l08",
+          "number": 8,
+          "title": "Mode competition and gain bandwidth",
+          "page": 10,
+          "status": "Starter — opening section only",
+          "cards": [
+            {
+              "id": "5b5-l08-g-candidate",
+              "type": "general",
+              "question": "Does every cavity mode within the gain bandwidth lase?",
+              "answer": "No. The bandwidth gives candidate modes, not a guaranteed number of lasing modes."
+            },
+            {
+              "id": "5b5-l08-g-bandwidth",
+              "type": "general",
+              "question": "What is the difference between Δνg and Δνh?",
+              "answer": "Δνg is the gain bandwidth of the entire population; Δνh is homogeneous linewidth of an individual transition."
+            },
+            {
+              "id": "5b5-l08-g-homo",
+              "type": "general",
+              "question": "Why does Δνh ≫ FSR lead to mode competition?",
+              "answer": "Multiple modes share the same individual gain curve, so the dominant mode depletes shared gain."
+            },
+            {
+              "id": "5b5-l08-g-inhomo",
+              "type": "general",
+              "question": "What happens when Δνh ≪ FSR in an inhomogeneously broadened medium?",
+              "answer": "Modes can interact with different subsets of atoms and burn separate spectral holes."
+            },
+            {
+              "id": "5b5-l08-g-spatial",
+              "type": "general",
+              "question": "How does spatial hole burning differ from spectral hole burning?",
+              "answer": "Gain depletion occurs at physical positions in the cavity, rather than specific frequencies."
+            },
+            {
+              "id": "5b5-l08-e-gain",
+              "type": "equation",
+              "question": "State the equation for small-signal gain relation.",
+              "answer": "g = σΔN",
+              "detail": "Cross-section times population inversion density."
+            },
+            {
+              "id": "5b5-l08-e-threshold",
+              "type": "equation",
+              "question": "State the equation for threshold gain.",
+              "answer": "gₜₕ = α + (1/2L) ln[1/(R₁R₂)]",
+              "detail": "Round-trip gain balances losses."
+            },
+            {
+              "id": "5b5-l08-e-sat",
+              "type": "equation",
+              "question": "State the equation for saturated gain.",
+              "answer": "g = g₀/(1 + I/Iₛₐₜ)",
+              "detail": "Gain falls with increasing intensity."
+            },
+            {
+              "id": "5b5-l08-e-out",
+              "type": "equation",
+              "question": "State the equation for above-threshold output power.",
+              "answer": "Pₒᵤₜ = ηₛ(Pₚᵤₘₚ − Pₜₕ)",
+              "detail": "Linear slope approximation."
+            },
+            {
+              "id": "5b5-l08-e-mode",
+              "type": "equation",
+              "question": "State the equation for cavity resonance frequency.",
+              "answer": "νₘ = mc/(2nd)",
+              "detail": "Nondispersive medium."
+            },
+            {
+              "id": "5b5-l08-e-fsr",
+              "type": "equation",
+              "question": "State the equation for free spectral range.",
+              "answer": "FSR = c/(2nd)",
+              "detail": "Nondispersive medium."
+            },
+            {
+              "id": "5b5-l08-e-div",
+              "type": "equation",
+              "question": "State the equation for gaussian divergence half-angle.",
+              "answer": "θ = λ/(πw₀)",
+              "detail": "Gaussian beam."
+            },
+            {
+              "id": "5b5-l08-e-R",
+              "type": "equation",
+              "question": "State the equation for normal-incidence power reflectance.",
+              "answer": "R = [(n₁ − n₂)/(n₁ + n₂)]²",
+              "detail": "Dielectric interface."
+            },
+            {
+              "id": "5b5-l08-e-crit",
+              "type": "equation",
+              "question": "State the equation for critical angle.",
+              "answer": "θ꜀ = arcsin(n₂/n₁)",
+              "detail": "n₁ > n₂."
+            },
+            {
+              "id": "5b5-l08-e-N",
+              "type": "equation",
+              "question": "State the equation for approximate number of candidate modes.",
+              "answer": "N ≈ Δνg/FSR",
+              "detail": "Gain bandwidth is a property of gain medium, often given."
+            }
+          ],
+          "equations": [
+            {
+              "id": "5b5-l08-e-gain",
+              "name": "Small-signal gain relation",
+              "formula": "g = σΔN",
+              "context": "Cross-section times population inversion density."
+            },
+            {
+              "id": "5b5-l08-e-threshold",
+              "name": "Threshold gain",
+              "formula": "gₜₕ = α + (1/2L) ln[1/(R₁R₂)]",
+              "context": "Round-trip gain balances losses."
+            },
+            {
+              "id": "5b5-l08-e-sat",
+              "name": "Saturated gain",
+              "formula": "g = g₀/(1 + I/Iₛₐₜ)",
+              "context": "Gain falls with increasing intensity."
+            },
+            {
+              "id": "5b5-l08-e-out",
+              "name": "Above-threshold output power",
+              "formula": "Pₒᵤₜ = ηₛ(Pₚᵤₘₚ − Pₜₕ)",
+              "context": "Linear slope approximation."
+            },
+            {
+              "id": "5b5-l08-e-mode",
+              "name": "Cavity resonance frequency",
+              "formula": "νₘ = mc/(2nd)",
+              "context": "Nondispersive medium."
+            },
+            {
+              "id": "5b5-l08-e-fsr",
+              "name": "Free spectral range",
+              "formula": "FSR = c/(2nd)",
+              "context": "Nondispersive medium."
+            },
+            {
+              "id": "5b5-l08-e-div",
+              "name": "Gaussian divergence half-angle",
+              "formula": "θ = λ/(πw₀)",
+              "context": "Gaussian beam."
+            },
+            {
+              "id": "5b5-l08-e-R",
+              "name": "Normal-incidence power reflectance",
+              "formula": "R = [(n₁ − n₂)/(n₁ + n₂)]²",
+              "context": "Dielectric interface."
+            },
+            {
+              "id": "5b5-l08-e-crit",
+              "name": "Critical angle",
+              "formula": "θ꜀ = arcsin(n₂/n₁)",
+              "context": "n₁ > n₂."
+            },
+            {
+              "id": "5b5-l08-e-N",
+              "name": "Approximate number of candidate modes",
+              "formula": "N ≈ Δνg/FSR",
+              "context": "Gain bandwidth is a property of gain medium, often given."
+            }
+          ],
+          "variables": [
+            {
+              "symbol": "g, g₀, gₜₕ",
+              "meaning": "Gain, unsaturated gain, threshold gain",
+              "units": "m⁻¹",
+              "definition": "g = σΔN; threshold equation"
+            },
+            {
+              "symbol": "σ",
+              "meaning": "Transition cross-section",
+              "units": "m²",
+              "definition": "Material/transition property"
+            },
+            {
+              "symbol": "ΔN",
+              "meaning": "Population inversion density",
+              "units": "m⁻³",
+              "definition": "Upper minus lower population density"
+            },
+            {
+              "symbol": "α",
+              "meaning": "Internal loss coefficient",
+              "units": "m⁻¹",
+              "definition": "Cavity loss parameter"
+            },
+            {
+              "symbol": "L, d",
+              "meaning": "Cavity length",
+              "units": "m",
+              "definition": "Mirror spacing"
+            },
+            {
+              "symbol": "R₁, R₂, R",
+              "meaning": "Power reflectivities",
+              "units": "1",
+              "definition": "Mirror or interface power ratios"
+            },
+            {
+              "symbol": "I, Iₛₐₜ",
+              "meaning": "Intensity, saturation intensity",
+              "units": "W/m²",
+              "definition": "Saturation scale"
+            },
+            {
+              "symbol": "Pₒᵤₜ, Pₚᵤₘₚ, Pₜₕ",
+              "meaning": "Output, pump and threshold power",
+              "units": "W",
+              "definition": "Laser power variables"
+            },
+            {
+              "symbol": "ηₛ",
+              "meaning": "Slope efficiency",
+              "units": "1",
+              "definition": "Slope of output vs pump power"
+            },
+            {
+              "symbol": "νₘ, FSR",
+              "meaning": "Mode frequency, mode spacing",
+              "units": "Hz",
+              "definition": "νₘ = m FSR; FSR = c/(2nd)"
+            },
+            {
+              "symbol": "m",
+              "meaning": "Longitudinal mode index",
+              "units": "1",
+              "definition": "Integer"
+            },
+            {
+              "symbol": "c",
+              "meaning": "Vacuum light speed",
+              "units": "m/s",
+              "definition": "≈ 3 × 10⁸"
+            },
+            {
+              "symbol": "n, n₁, n₂",
+              "meaning": "Refractive indices",
+              "units": "1",
+              "definition": "Material property"
+            },
+            {
+              "symbol": "θ, θ꜀",
+              "meaning": "Divergence, critical angle",
+              "units": "rad",
+              "definition": "Equations above"
+            },
+            {
+              "symbol": "λ, w₀",
+              "meaning": "Wavelength, waist radius",
+              "units": "m",
+              "definition": "Beam properties"
+            },
+            {
+              "symbol": "N",
+              "meaning": "Candidate mode count",
+              "units": "1",
+              "definition": "≈ Δνg/FSR"
+            },
+            {
+              "symbol": "Δνg",
+              "meaning": "Gain bandwidth (FWHM)",
+              "units": "Hz",
+              "definition": "Ensemble gain spectrum width"
+            },
+            {
+              "symbol": "Δνh",
+              "meaning": "Homogeneous linewidth",
+              "units": "Hz",
+              "definition": "Individual transition width"
+            }
+          ],
+          "flags": []
+        },
+        {
+          "id": "5b5-l09",
+          "number": 9,
+          "title": "Optical pulses and time-bandwidth product",
+          "page": 11,
+          "status": "Starter — opening section only",
+          "cards": [
+            {
+              "id": "5b5-l09-g-pulse",
+              "type": "general",
+              "question": "What is an optical pulse?",
+              "answer": "A rapidly oscillating carrier with a short time-dependent amplitude envelope."
+            },
+            {
+              "id": "5b5-l09-g-env",
+              "type": "general",
+              "question": "What is the difference between envelope and carrier?",
+              "answer": "The envelope controls amplitude over time; carrier describes rapid optical oscillations."
+            },
+            {
+              "id": "5b5-l09-g-tbp",
+              "type": "general",
+              "question": "What does the time-bandwidth product measure?",
+              "answer": "How concentrated a pulse is in time relative to its frequency bandwidth."
+            },
+            {
+              "id": "5b5-l09-g-tl",
+              "type": "general",
+              "question": "What is a transform-limited pulse?",
+              "answer": "Shortest possible duration for a given spectrum and pulse shape."
+            },
+            {
+              "id": "5b5-l09-g-gauss",
+              "type": "general",
+              "question": "What is the minimum FWHM time-bandwidth product for Gaussian pulses?",
+              "answer": "Approximately 0.44."
+            },
+            {
+              "id": "5b5-l09-e-vac",
+              "type": "equation",
+              "question": "State the equation for vacuum wave relations.",
+              "answer": "c = λν; ω = 2πν; T = 1/ν",
+              "detail": "Basic wave relations."
+            },
+            {
+              "id": "5b5-l09-e-index",
+              "type": "equation",
+              "question": "State the equation for refractive index.",
+              "answer": "n = c/vₚ",
+              "detail": "Ratio of vacuum speed to phase velocity."
+            },
+            {
+              "id": "5b5-l09-e-round",
+              "type": "equation",
+              "question": "State the equation for cavity round-trip time.",
+              "answer": "Tᴿ = 1/FSR",
+              "detail": "Mode-locking prerequisite."
+            },
+            {
+              "id": "5b5-l09-e-rep",
+              "type": "equation",
+              "question": "State the equation for pulse repetition frequency.",
+              "answer": "fᵣₑₚ = 1/Tᴿ = FSR",
+              "detail": "One pulse per round trip."
+            },
+            {
+              "id": "5b5-l09-e-energy",
+              "type": "equation",
+              "question": "State the equation for pulse energy.",
+              "answer": "Eₚ = Pₐᵥg Tᴿ",
+              "detail": "One pulse per round trip."
+            },
+            {
+              "id": "5b5-l09-e-peak",
+              "type": "equation",
+              "question": "State the equation for peak power estimate.",
+              "answer": "Pₚₑₐₖ ≈ Eₚ/Δt",
+              "detail": "Approximation depends on pulse shape."
+            },
+            {
+              "id": "5b5-l09-e-carrier",
+              "type": "equation",
+              "question": "State the equation for optical pulse field.",
+              "answer": "E(t) = A(t) cos(ω₀t)",
+              "detail": "A(t) is envelope."
+            },
+            {
+              "id": "5b5-l09-e-gauss",
+              "type": "equation",
+              "question": "State the equation for gaussian amplitude envelope.",
+              "answer": "A(t) = A₀ exp[−2 ln(2)t²/τ²]",
+              "detail": "τ is intensity FWHM."
+            },
+            {
+              "id": "5b5-l09-e-gaussI",
+              "type": "equation",
+              "question": "State the equation for gaussian intensity envelope.",
+              "answer": "I(t)/I₀ = exp[−4 ln(2)t²/τ²]",
+              "detail": "τ is intensity FWHM."
+            },
+            {
+              "id": "5b5-l09-e-period",
+              "type": "equation",
+              "question": "State the equation for carrier oscillation period.",
+              "answer": "T₀ = 1/ν₀ = λ₀/c",
+              "detail": "Vacuum wavelength."
+            },
+            {
+              "id": "5b5-l09-e-cycles",
+              "type": "equation",
+              "question": "State the equation for number of carrier cycles per pulse.",
+              "answer": "N꜀ᵧ꜀ₗₑₛ = cτ/λ₀",
+              "detail": "Approximate number in pulse FWHM."
+            },
+            {
+              "id": "5b5-l09-e-length",
+              "type": "equation",
+              "question": "State the equation for spatial pulse length in vacuum.",
+              "answer": "Lₚᵤₗₛₑ = cτ",
+              "detail": "Vacuum propagation."
+            },
+            {
+              "id": "5b5-l09-e-tbp",
+              "type": "equation",
+              "question": "State the equation for gaussian time-bandwidth bound.",
+              "answer": "Δν τ ≥ 0.44",
+              "detail": "Intensity FWHM convention."
+            },
+            {
+              "id": "5b5-l09-e-tl",
+              "type": "equation",
+              "question": "State the equation for transform-limited gaussian duration.",
+              "answer": "Δt = τ = 0.44/Δν",
+              "detail": "Equality at the minimum."
+            }
+          ],
+          "equations": [
+            {
+              "id": "5b5-l09-e-vac",
+              "name": "Vacuum wave relations",
+              "formula": "c = λν; ω = 2πν; T = 1/ν",
+              "context": "Basic wave relations."
+            },
+            {
+              "id": "5b5-l09-e-index",
+              "name": "Refractive index",
+              "formula": "n = c/vₚ",
+              "context": "Ratio of vacuum speed to phase velocity."
+            },
+            {
+              "id": "5b5-l09-e-round",
+              "name": "Cavity round-trip time",
+              "formula": "Tᴿ = 1/FSR",
+              "context": "Mode-locking prerequisite."
+            },
+            {
+              "id": "5b5-l09-e-rep",
+              "name": "Pulse repetition frequency",
+              "formula": "fᵣₑₚ = 1/Tᴿ = FSR",
+              "context": "One pulse per round trip."
+            },
+            {
+              "id": "5b5-l09-e-energy",
+              "name": "Pulse energy",
+              "formula": "Eₚ = Pₐᵥg Tᴿ",
+              "context": "One pulse per round trip."
+            },
+            {
+              "id": "5b5-l09-e-peak",
+              "name": "Peak power estimate",
+              "formula": "Pₚₑₐₖ ≈ Eₚ/Δt",
+              "context": "Approximation depends on pulse shape."
+            },
+            {
+              "id": "5b5-l09-e-carrier",
+              "name": "Optical pulse field",
+              "formula": "E(t) = A(t) cos(ω₀t)",
+              "context": "A(t) is envelope."
+            },
+            {
+              "id": "5b5-l09-e-gauss",
+              "name": "Gaussian amplitude envelope",
+              "formula": "A(t) = A₀ exp[−2 ln(2)t²/τ²]",
+              "context": "τ is intensity FWHM."
+            },
+            {
+              "id": "5b5-l09-e-gaussI",
+              "name": "Gaussian intensity envelope",
+              "formula": "I(t)/I₀ = exp[−4 ln(2)t²/τ²]",
+              "context": "τ is intensity FWHM."
+            },
+            {
+              "id": "5b5-l09-e-period",
+              "name": "Carrier oscillation period",
+              "formula": "T₀ = 1/ν₀ = λ₀/c",
+              "context": "Vacuum wavelength."
+            },
+            {
+              "id": "5b5-l09-e-cycles",
+              "name": "Number of carrier cycles per pulse",
+              "formula": "N꜀ᵧ꜀ₗₑₛ = cτ/λ₀",
+              "context": "Approximate number in pulse FWHM."
+            },
+            {
+              "id": "5b5-l09-e-length",
+              "name": "Spatial pulse length in vacuum",
+              "formula": "Lₚᵤₗₛₑ = cτ",
+              "context": "Vacuum propagation."
+            },
+            {
+              "id": "5b5-l09-e-tbp",
+              "name": "Gaussian time-bandwidth bound",
+              "formula": "Δν τ ≥ 0.44",
+              "context": "Intensity FWHM convention."
+            },
+            {
+              "id": "5b5-l09-e-tl",
+              "name": "Transform-limited Gaussian duration",
+              "formula": "Δt = τ = 0.44/Δν",
+              "context": "Equality at the minimum."
+            }
+          ],
+          "variables": [
+            {
+              "symbol": "c, vₚ",
+              "meaning": "Vacuum speed, phase velocity",
+              "units": "m/s",
+              "definition": "vₚ = c/n"
+            },
+            {
+              "symbol": "λ, λ₀",
+              "meaning": "Wavelength, carrier vacuum wavelength",
+              "units": "m",
+              "definition": "λ₀ = c/ν₀"
+            },
+            {
+              "symbol": "ν, ν₀",
+              "meaning": "Frequency, carrier frequency",
+              "units": "Hz",
+              "definition": "ω/(2π)"
+            },
+            {
+              "symbol": "ω, ω₀",
+              "meaning": "Angular frequency, carrier angular frequency",
+              "units": "rad/s",
+              "definition": "2πν"
+            },
+            {
+              "symbol": "T, T₀",
+              "meaning": "Period, carrier period",
+              "units": "s",
+              "definition": "1/ν"
+            },
+            {
+              "symbol": "n",
+              "meaning": "Refractive index",
+              "units": "1",
+              "definition": "c/vₚ"
+            },
+            {
+              "symbol": "Tᴿ",
+              "meaning": "Cavity round-trip time",
+              "units": "s",
+              "definition": "1/FSR"
+            },
+            {
+              "symbol": "FSR, fᵣₑₚ",
+              "meaning": "Mode spacing, repetition frequency",
+              "units": "Hz",
+              "definition": "1/Tᴿ"
+            },
+            {
+              "symbol": "Eₚ",
+              "meaning": "Pulse energy",
+              "units": "J",
+              "definition": "Pₐᵥg Tᴿ"
+            },
+            {
+              "symbol": "Pₐᵥg, Pₚₑₐₖ",
+              "meaning": "Average and peak power",
+              "units": "W",
+              "definition": "Peak approximately Eₚ/Δt"
+            },
+            {
+              "symbol": "E(t), A(t), A₀",
+              "meaning": "Electric field, envelope, peak amplitude",
+              "units": "V/m",
+              "definition": "Gaussian envelope above"
+            },
+            {
+              "symbol": "I(t), I₀",
+              "meaning": "Instantaneous and peak intensity",
+              "units": "W/m²",
+              "definition": "Intensity envelope above"
+            },
+            {
+              "symbol": "t, τ, Δt",
+              "meaning": "Time, pulse duration (intensity FWHM)",
+              "units": "s",
+              "definition": "τ = Δt for this lecture"
+            },
+            {
+              "symbol": "Δν",
+              "meaning": "Spectral intensity bandwidth (FWHM)",
+              "units": "Hz",
+              "definition": "Spectral width"
+            },
+            {
+              "symbol": "N꜀ᵧ꜀ₗₑₛ",
+              "meaning": "Carrier cycle count",
+              "units": "1",
+              "definition": "cτ/λ₀"
+            },
+            {
+              "symbol": "Lₚᵤₗₛₑ",
+              "meaning": "Spatial pulse length",
+              "units": "m",
+              "definition": "cτ in vacuum"
+            }
+          ],
+          "flags": [
+            "Taylor-series line in the notes appears to repeat f′(a); omitted pending verification."
+          ]
+        },
+        {
+          "id": "5b5-l10",
+          "number": 10,
+          "title": "Not yet provided",
+          "page": 13,
+          "status": "Blank heading",
+          "cards": [],
+          "equations": [],
+          "variables": [],
+          "flags": []
+        },
+        {
+          "id": "5b5-l11",
+          "number": 11,
+          "title": "Optical fibres — rough notes",
+          "page": 14,
+          "status": "Rough notes — verify before drilling",
+          "cards": [
+            {
+              "id": "5b5-l11-g-v",
+              "type": "general",
+              "question": "What does the V-number describe?",
+              "answer": "Normalised frequency associated with how many modes a fibre can support."
+            },
+            {
+              "id": "5b5-l11-g-lp",
+              "type": "general",
+              "question": "What does LP stand for?",
+              "answer": "Linearly polarised."
+            },
+            {
+              "id": "5b5-l11-g-wave",
+              "type": "general",
+              "question": "How does increasing wavelength affect the number of supported modes for fixed fibre geometry?",
+              "answer": "The notes indicate that fewer modes fit at longer wavelengths."
+            }
+          ],
+          "equations": [],
+          "variables": [
+            {
+              "symbol": "V",
+              "meaning": "Normalised frequency / V-number",
+              "units": "1",
+              "definition": "Equation not supplied on this page"
+            },
+            {
+              "symbol": "NA",
+              "meaning": "Numerical aperture",
+              "units": "1",
+              "definition": "Question in notes; no equation supplied here"
+            },
+            {
+              "symbol": "b",
+              "meaning": "Normalised propagation parameter (likely)",
+              "units": "1",
+              "definition": "Meaning needs verification"
+            }
+          ],
+          "flags": [
+            "Notes contain unanswered questions about NA, k vector, mode patterns and dB vs dBm. The statement about single-mode fibres carrying multiple modes needs clarification before becoming a card."
+          ]
+        },
+        {
+          "id": "5b5-l12",
+          "number": 12,
+          "title": "Unfinished notes",
+          "page": 15,
+          "status": "Unanswered question only",
+          "cards": [],
+          "equations": [],
+          "variables": [],
+          "flags": [
+            "Page contains an unclear question about free-space light propagation; no verified flashcard or equation extracted."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5b13",
+      "name": "5B13 Electric Vehicles",
+      "lectures": []
+    },
+    {
+      "id": "4b5",
+      "name": "4B5 Quantum & Nanoelectronics",
+      "lectures": []
+    }
+  ],
+  "source": "5B5.pdf",
+  "coverage": "Lectures 1–2: full-page first pass; Lectures 3–9: opening section only; 10–12: incomplete source. Units and short conditions are editorial annotations where not explicitly written."
+}
